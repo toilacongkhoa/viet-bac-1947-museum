@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Việt Bắc 1947 – Bảo tàng số</title>
+<meta name="description" content="Bảo tàng số 3D về chiến dịch Việt Bắc thu – đông 1947: sảnh đón và sáu phòng trưng bày.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23a52f1d'/><path fill='%23ffd48b' d='M16 5l2.6 7.6h8l-6.4 4.8 2.4 7.7L16 20.4l-6.6 4.7 2.4-7.7-6.4-4.8h8z'/></svg>">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/museum.css">
+<link rel="stylesheet" href="css/sandtable.css">
+</head>
+<body class="intro">
+<div id="stage"></div>
+<header id="top">
+  <button id="home" type="button" aria-label="Về sảnh đón"><span class="star" aria-hidden="true">★</span><span>Việt Bắc 1947</span></button>
+  <p id="where" aria-live="polite"></p>
+  <nav aria-label="Công cụ">
+    <button id="btn-tour" type="button">Tham quan tự động</button>
+    <button id="btn-above" type="button">Nhìn từ trên</button>
+    <button id="btn-map" type="button">Sơ đồ và danh mục</button>
+  </nav>
+</header>
+<aside id="panel" hidden aria-labelledby="p-title">
+  <button id="p-close" type="button" class="x" aria-label="Đóng thuyết minh">✕</button>
+  <div id="p-scroll">
+    <figure id="p-fig" hidden><button id="p-zoom" type="button" aria-label="Phóng to ảnh"><img id="p-img" alt=""></button><figcaption id="p-cap"></figcaption></figure>
+    <p id="p-date"></p><h2 id="p-title"></h2><p id="p-body"></p>
+    <ul id="p-facts"></ul><p id="p-note"></p>
+    <div id="p-src"></div>
+  </div>
+  <div id="p-nav"><button id="p-prev" type="button">‹ Trước</button><span id="p-count"></span><button id="p-next" type="button">Tiếp ›</button></div>
+</aside>
+<div id="tip" hidden></div>
+<dialog id="map" aria-labelledby="map-title"><button type="button" class="x" data-close aria-label="Đóng">✕</button><h2 id="map-title">Sơ đồ và danh mục</h2><div id="map-body"><svg id="plan" viewBox="-22 -20 44 38.5" role="img" aria-label="Sơ đồ bảo tàng"></svg><div id="list"></div></div></dialog>
+<dialog id="photo" aria-label="Ảnh phóng to"><button type="button" class="x" data-close aria-label="Đóng">✕</button><img id="photo-img" alt=""><p id="photo-cap"></p></dialog>
+<section id="welcome">
+  <h1>Việt Bắc 1947</h1>
+  <p>Bảo tàng số về chiến dịch Việt Bắc thu – đông. Sáu phòng trưng bày quanh một sa bàn địa hình.</p>
+  <div class="go"><button id="enter" type="button" disabled>Đang mở cửa…</button></div>
+  <p class="how">Bấm vòng tròn trên sàn hoặc cửa để đi, kéo chuột để nhìn quanh, bấm vào hiện vật để đọc. Cũng có thể đi bằng W A S D.</p>
+</section>
+<noscript>Bảo tàng cần JavaScript để dựng không gian 3D.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "viet-bac-1947-museum",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bảo tàng số 3D: Chiến dịch Việt Bắc thu – đông 1947",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "vendor": "esbuild node_modules/three/build/three.module.js --bundle --minify --format=esm --legal-comments=inline --outfile=vendor/three.module.min.js",
+    "bake": "node tools/bake.mjs",
+    "test": "node --test tools/*.test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.2",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0",
+    "three-mesh-bvh": "^0.10.1"
+  }
+}

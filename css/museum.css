@@ -1,0 +1,44 @@
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2"); unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122 }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2"); unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122 }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 800; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-vietnamese-800-normal.woff2) format("woff2"); unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 800; font-display: swap; src: url(../assets/fonts/be-vietnam-pro-latin-800-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122 }
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--night); color: var(--cream); font: 400 var(--fs-m)/1.6 var(--font-ui) }
+button { font: 600 var(--fs-s)/1.2 var(--font-ui); color: inherit; background: none; border: 0; cursor: pointer; min-height: var(--tap); padding: 0 var(--sp-4); border-radius: var(--radius) }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+button:disabled { cursor: default; opacity: .6 }
+[hidden] { display: none !important }
+#stage { position: fixed; inset: 0 }
+#stage canvas { display: block; touch-action: none; cursor: grab; outline: 0 }
+#stage canvas.drag { cursor: grabbing } #stage canvas.hot { cursor: pointer }
+#top { position: fixed; inset: 0 0 auto; display: flex; align-items: center; gap: var(--sp-4); padding: var(--sp-3) var(--sp-4); pointer-events: none }
+#top > * { pointer-events: auto }
+#home, #top nav { background: var(--night-panel); border: 1px solid var(--line); border-radius: var(--radius) }
+#home { font-weight: 800; font-size: var(--fs-m) } .star { color: var(--gold); margin-right: var(--sp-2) }
+#where { margin: 0; flex: 1; text-shadow: 0 1px 6px #000, 0 0 2px #000; font-weight: 600 }
+#top nav { display: flex } #top nav button:hover, #home:hover { background: #ffd48b26 } #top nav button[aria-pressed=true] { background: var(--gold); color: var(--ink) }
+#panel { position: fixed; right: var(--sp-4); top: 76px; bottom: var(--sp-4); width: min(400px, calc(100vw - 2 * var(--sp-4))); display: flex; flex-direction: column; background: var(--paper); color: var(--ink); border-radius: var(--radius-l); box-shadow: 0 12px 40px #0008; overflow: hidden }
+#p-scroll { overflow: auto; padding: var(--sp-6); flex: 1 }
+.x { position: absolute; right: var(--sp-2); top: var(--sp-2); width: var(--tap); padding: 0; background: var(--paper); color: var(--ink); z-index: 2; border-radius: 50% } .x:hover { background: var(--paper-2) }
+#p-fig { margin: calc(-1 * var(--sp-6)) calc(-1 * var(--sp-6)) var(--sp-4) } #p-zoom { padding: 0; width: 100%; border-radius: 0; background: #ddceb0; cursor: zoom-in } #p-img { display: block; width: 100%; max-height: 260px; object-fit: contain }
+#p-cap { padding: var(--sp-2) var(--sp-6) 0; font-size: var(--fs-xs); color: #6a5340 } #panel a, #photo a { color: var(--red) }
+#p-date { margin: 0; color: var(--red); font-weight: 600; font-size: var(--fs-s) } #p-title { margin: var(--sp-1) 0 var(--sp-3); font: 800 var(--fs-xl)/1.2 var(--font-title); text-wrap: balance }
+#p-body { margin: 0 0 var(--sp-4) } #p-facts { padding-left: 1.2em; margin: 0 0 var(--sp-4) } #p-facts:empty, #p-note:empty { display: none } #p-note { font-size: var(--fs-s); background: var(--paper-2); padding: var(--sp-3); border-radius: var(--radius) }
+#p-src { font-size: var(--fs-xs) } #p-src a { display: block; margin-top: var(--sp-1) }
+#p-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--sp-2); border-top: 1px solid #0002; font-size: var(--fs-s) } #p-nav button:hover { background: var(--paper-2) }
+#p-nav #p-next { background: var(--red); color: #fff } #p-nav #p-next:hover { background: var(--red-dark) }
+#tip { position: fixed; left: 0; top: 0; pointer-events: none; background: var(--night-panel); padding: var(--sp-1) var(--sp-3); border-radius: var(--radius); font-size: var(--fs-s); white-space: nowrap }
+dialog { border: 0; padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--radius-l); max-width: min(1080px, 94vw); max-height: 90dvh } dialog::backdrop { background: #120b06b3 }
+#map { width: 1080px } #map h2 { margin: 0 0 var(--sp-4); font: 800 var(--fs-xl)/1.2 var(--font-title) } #map-body { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--sp-6) } #plan { width: 100%; align-self: start } #plan g { cursor: pointer } #plan g:hover path { filter: brightness(1.12) } #plan text { font-family: var(--font-ui); text-anchor: middle; pointer-events: none }
+#list { max-height: 64dvh; overflow: auto } #list h3 { margin: var(--sp-4) 0 var(--sp-1); font: 800 var(--fs-m)/1.3 var(--font-ui) } #list h3:first-child { margin-top: 0 } #list button { display: block; width: 100%; text-align: left; font-weight: 400; min-height: 36px; padding: 0 var(--sp-3) } #list button:hover { background: var(--paper-2) }
+#photo { max-width: 96vw; text-align: center; padding: var(--sp-4) } #photo-img { max-width: 92vw; max-height: 76dvh } #photo-cap { margin: var(--sp-2) 0 0; font-size: var(--fs-s) }
+#welcome { position: fixed; left: clamp(16px, 6vw, 96px); bottom: clamp(24px, 9vh, 96px); max-width: 520px; transition: opacity .6s; text-shadow: 0 2px 14px #000a }
+#welcome h1 { margin: 0; font: 800 clamp(44px, 7vw, 92px)/1 var(--font-title); letter-spacing: -.02em } #welcome p { font-size: var(--fs-l); margin: var(--sp-4) 0 } #welcome .how { font-size: var(--fs-s) }
+#enter { background: var(--red); color: #fff; font-size: var(--fs-m); min-height: 52px; padding: 0 var(--sp-8) } #enter:not(:disabled):hover { background: var(--red-dark) }
+body.intro #top { visibility: hidden } body.intro #stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(75deg, #140b06d9, #140b0600 62%); pointer-events: none } body:not(.intro) #welcome { opacity: 0; visibility: hidden; pointer-events: none }
+@media (max-width: 760px) {
+  #where { display: none } #top { flex-wrap: wrap; gap: var(--sp-2) } #top nav { flex: 1 } #top nav button { flex: 1; padding: 0 var(--sp-2); font-size: var(--fs-xs) }
+  #panel { left: 0; right: 0; bottom: 0; top: 46%; width: auto; border-radius: var(--radius-l) var(--radius-l) 0 0 } #map-body { grid-template-columns: 1fr } #list { max-height: none }
+}

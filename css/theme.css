@@ -1,0 +1,22 @@
+/* Nơi duy nhất đặt màu, chữ và khoảng cách dùng chung (tông màu lấy từ bản demo gốc). */
+:root {
+  --ink: #2b1b12;
+  --paper: #fbf1dc;
+  --paper-2: #f0dfbf;
+  --night: #1e1814;
+  --night-panel: #211811eb;
+  --cream: #fff1d9;
+  --cream-dim: #dcc6a2;
+  --gold: #ffd48b;
+  --line: #edcb9159;
+  --red: #a52f1d;
+  --red-dark: #7f2314;
+  --blue: #35587a;
+  --green: #4a5636;
+  --font-ui: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+  --font-title: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+  --fs-xs: 12px; --fs-s: 14px; --fs-m: 16px; --fs-l: 20px; --fs-xl: 28px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-6: 24px; --sp-8: 32px;
+  --radius: 10px; --radius-l: 16px;
+  --tap: 44px;
+}
