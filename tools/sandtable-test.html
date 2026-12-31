@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Thử sa bàn</title>
+<link rel="stylesheet" href="../css/theme.css"><link rel="stylesheet" href="../css/sandtable.css">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#1e1814}#stage{position:fixed;inset:0}canvas{display:block;touch-action:none}</style></head>
+<body><div id="stage"></div>
+<script type="module">
+import * as THREE from '../vendor/three.module.min.js';
+import { createSandTable } from '../js/sandtable.js';
+import { createSandTableUI } from '../js/sandtable-ui.js';
+// Trang thử: ?t=55 dừng ở giây 55, ?eye=1 nhìn ngang tầm mắt khách
+const q = new URLSearchParams(location.search), stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; stage.append(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x2a211a);
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0x6b5a48, 1.7)); const sun = new THREE.DirectionalLight(0xfff0d8, 1.9); sun.position.set(-4, 6, -3); scene.add(sun);
+const camera = new THREE.PerspectiveCamera(50, 1, .05, 100);
+const table = await createSandTable({ THREE, base: '../assets/sandtable/' }); scene.add(table.group);
+const block = new THREE.Mesh(new THREE.BoxGeometry(6.3, .8, table.depth - .1), new THREE.MeshStandardMaterial({ color: 0x3a281c })); block.position.y = -.401; scene.add(block);
+const ui = createSandTableUI({ table, root: stage, onClose: () => setTimeout(ui.show, 1500) }); ui.show();
+if (q.has('t')) { table.pause(); table.seek(q.get('t')); }
+const orbit = { yaw: 0, pitch: q.has('eye') ? .3 : .95, r: q.has('eye') ? 5.2 : 7.4 };
+let drag = null;
+renderer.domElement.onpointerdown = (e) => { drag = [e.clientX, e.clientY]; renderer.domElement.setPointerCapture(e.pointerId); };
+renderer.domElement.onpointermove = (e) => { if (!drag) return; orbit.yaw -= (e.clientX - drag[0]) * .006; orbit.pitch = Math.min(1.5, Math.max(.08, orbit.pitch + (e.clientY - drag[1]) * .005)); drag = [e.clientX, e.clientY]; };
+renderer.domElement.onpointerup = () => { drag = null; };
+renderer.domElement.addEventListener('wheel', (e) => { orbit.r = Math.min(20, Math.max(2, orbit.r * (1 + e.deltaY * .001))); }, { passive: true });
+const fit = () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }; addEventListener('resize', fit); fit();
+let last = performance.now();
+const draw = (now) => {
+  table.update((now - last) / 1000); last = now;
+  const r = orbit.r * Math.max(1, 1.02 / camera.aspect);
+  camera.position.set(Math.sin(orbit.yaw) * Math.cos(orbit.pitch) * r, Math.sin(orbit.pitch) * r, Math.cos(orbit.yaw) * Math.cos(orbit.pitch) * r + .45); camera.lookAt(0, 0, .45);
+  camera.setViewOffset(innerWidth, innerHeight, 0, ui.element.offsetHeight / 2, innerWidth, innerHeight);
+  renderer.render(scene, camera);
+};
+renderer.setAnimationLoop(draw);
+window.__test = { THREE, renderer, scene, camera, table, orbit, ui, draw };
+</script></body></html>

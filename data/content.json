@@ -1,0 +1,1330 @@
+{
+  "museum": {
+    "title": "Việt Bắc 1947",
+    "subtitle": "Chiến dịch Việt Bắc thu – đông 1947",
+    "intro": "Tháng 10/1947, hơn 10.000 quân Pháp tiến công Việt Bắc, nơi các cơ quan lãnh đạo kháng chiến đang làm việc. Bảo tàng số này kể lại 75 ngày chiến đấu qua sáu phòng: từ bối cảnh, kế hoạch của Pháp, sự chuẩn bị của ta đến các trận đánh và kết quả. Mỗi mục có nguồn để bạn kiểm tra. Những chỗ các nguồn ghi khác nhau được nêu rõ. Vũ khí, tàu thuyền và đồ dùng dựng 3D trong các phòng là mô hình minh họa."
+  },
+  "rooms": [
+    {
+      "id": "r1",
+      "number": 1,
+      "title": "Bối cảnh lịch sử",
+      "intro": "Cuối năm 1946, chiến tranh lan ra cả nước. Các cơ quan lãnh đạo kháng chiến rời Hà Nội lên Việt Bắc. Phòng này giới thiệu vùng căn cứ, địa hình và những tính toán của hai bên trước tháng 10/1947.",
+      "items": [
+        {
+          "id": "r1-viet-bac",
+          "title": "Căn cứ địa Việt Bắc",
+          "date": "1946 – 1947",
+          "short": "Đầu năm 1947, Trung ương Đảng, Chính phủ và Bộ Tổng chỉ huy làm việc tại Việt Bắc, vùng núi phía bắc Hà Nội.",
+          "body": "Việt Bắc là vùng núi rừng giáp Trung Quốc ở phía bắc và nối với đồng bằng ở phía nam. Đây từng là căn cứ của cách mạng trước tháng 8/1945. Tháng 11/1946, khi nguy cơ chiến tranh đã rõ, một đội công tác do Trần Đăng Ninh phụ trách lên tìm nơi đặt cơ quan Trung ương. Sau ngày toàn quốc kháng chiến, các cơ quan, nhà máy và kho tàng chuyển dần lên đây. Theo Bảo tàng Lịch sử Quốc gia, từ Thái Nguyên về Hà Nội chỉ khoảng 80–90 km. Khoảng cách ấy đủ gần để giữ liên hệ với miền xuôi, còn rừng núi giúp các cơ quan phân tán và di chuyển khi bị uy hiếp.",
+          "facts": [
+            "Chiến dịch diễn ra trên địa bàn 5 tỉnh: Cao Bằng, Bắc Kạn, Lạng Sơn, Thái Nguyên, Tuyên Quang."
+          ],
+          "note": "Tên tỉnh trong bảo tàng dùng theo thời điểm năm 1947, trước các lần sáp nhập về sau.",
+          "sources": [
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Việt Bắc – Thủ đô gió ngàn",
+              "url": "https://baotanglichsu.vn/vi/Articles/3090/72749/thong-tin-bao-chi-trung-bay-chuyen-dje-viet-bac-thu-djo-gio-ngan.html"
+            },
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            }
+          ]
+        },
+        {
+          "id": "r1-toan-quoc",
+          "title": "Toàn quốc kháng chiến",
+          "date": "19.12.1946",
+          "short": "Đêm 19/12/1946, chiến sự nổ ra ở Hà Nội. Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến.",
+          "body": "Sau Hiệp định Sơ bộ tháng 3 và Tạm ước tháng 9/1946, xung đột giữa hai bên vẫn tiếp diễn ở Hải Phòng, Lạng Sơn rồi Hà Nội. Ngày 18/12, phía Pháp gửi tối hậu thư đòi giải tán lực lượng tự vệ và giành quyền kiểm soát thành phố. Tối 19/12, cuộc kháng chiến bắt đầu trên cả nước. Tại Hà Nội, bộ đội và tự vệ giữ chân quân Pháp khoảng 60 ngày đêm trong các khu phố. Khoảng thời gian đó giúp cơ quan, máy móc và người dân rời khỏi đô thị. Sang năm 1947, quân Pháp chiếm được nhiều thành phố nhưng chưa bắt được cơ quan lãnh đạo hay đánh tan bộ đội chủ lực.",
+          "facts": [
+            "Cuộc chiến đấu trong lòng Hà Nội kéo dài khoảng 60 ngày đêm."
+          ],
+          "sources": [
+            {
+              "label": "VietJack: Tóm tắt bài 18 SGK Lịch sử 12",
+              "url": "https://vietjack.com/giai-bai-tap-lich-su-12/nhung-nam-dau-cua-cuoc-khang-chien-toan-quoc-chong-thuc-dan-phap-1946-1950.jsp"
+            },
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Việt Bắc – Thủ đô gió ngàn",
+              "url": "https://baotanglichsu.vn/vi/Articles/3090/72749/thong-tin-bao-chi-trung-bay-chuyen-dje-viet-bac-thu-djo-gio-ngan.html"
+            },
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            }
+          ]
+        },
+        {
+          "id": "r1-atk",
+          "title": "An toàn khu Định Hóa",
+          "date": "20.05.1947",
+          "short": "ATK là tên gọi tắt của An toàn khu. Ngày 20/5/1947, Chủ tịch Hồ Chí Minh đến ở và làm việc tại đồi Khau Tý, Định Hóa.",
+          "body": "An toàn khu là nơi ở và làm việc bí mật của các cơ quan Trung ương. Khu vực được chọn gồm Định Hóa ở Thái Nguyên, Chợ Đồn ở Bắc Kạn, Sơn Dương và Chiêm Hóa ở Tuyên Quang cùng một số huyện lân cận. Các cơ quan không tập trung ở một thị xã mà chia thành nhiều bộ phận, nằm rải rác trong rừng và bản làng. Ngày 20/5/1947, Chủ tịch Hồ Chí Minh đến đồi Khau Tý, thuộc Điềm Mặc, Định Hóa. Tại đây, vào tháng 10/1947, Người viết xong cuốn Sửa đổi lối làm việc, ký bút danh X.Y.Z. Bản gốc hiện do Bảo tàng Lịch sử Quốc gia lưu giữ.",
+          "facts": [
+            "Quần thể di tích chiến khu Việt Bắc hiện có trên 400 điểm, theo Bảo tàng Lịch sử Quốc gia."
+          ],
+          "sources": [
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Việt Bắc – Thủ đô gió ngàn",
+              "url": "https://baotanglichsu.vn/vi/Articles/3090/72749/thong-tin-bao-chi-trung-bay-chuyen-dje-viet-bac-thu-djo-gio-ngan.html"
+            },
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            }
+          ]
+        },
+        {
+          "id": "r1-dia-hinh",
+          "title": "Giữa núi và sông",
+          "date": "VIỆT BẮC",
+          "short": "Đường ô tô ít, nhiều đoạn bám sườn núi. Sông Lô và sông Gâm vì thế trở thành tuyến vận chuyển quan trọng.",
+          "body": "Muốn vào Việt Bắc bằng xe hoặc tàu, một đoàn quân lớn chỉ có vài lối chính: đường số 4 từ Lạng Sơn lên Cao Bằng, đường số 3 qua Bắc Kạn, đường số 2 và sông Lô qua Tuyên Quang. Máy bay, pháo và xe cơ giới giúp quân Pháp tiến nhanh, nhưng rừng núi làm giảm tầm quan sát và chỗ triển khai. Càng đi xa, đoàn quân càng phụ thuộc vào con đường phía sau để nhận gạo, đạn và xăng. Phía Việt Nam cũng gặp khó: địa bàn rộng, liên lạc chậm, bộ đội phải đi bộ dài ngày. Địa hình ảnh hưởng tới cả hai bên, và chỉ có lợi cho bên biết cách sử dụng.",
+          "facts": [
+            "Theo Báo Nhân Dân, gọng kìm đường bộ dài 420 km, đường thủy dài 250 km."
+          ],
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            }
+          ]
+        },
+        {
+          "id": "r1-truoc-gio",
+          "title": "Trước giờ nổ súng",
+          "date": "27 – 29.09.1947",
+          "short": "Cuối tháng 9, Hội nghị quân sự lần thứ tư bàn về các hướng quân Pháp có thể tiến công trong mùa khô.",
+          "body": "Từ mùa hè năm 1947, Bộ Tổng chỉ huy nhận thấy quân Pháp tăng quân ở Bắc Bộ. Hội nghị quân sự lần thứ tư cuối tháng 9 thảo luận khả năng Pháp đánh lên Việt Bắc và yêu cầu giữ gìn chủ lực. Ngày 4/10, Bộ gửi mệnh lệnh cho các khu, nêu nhiều khả năng: càn quét đồng bằng, đánh lên Việt Bắc hoặc hoạt động ở miền Trung và Nam Bộ. Ta đoán được nguy cơ, nhưng không lường trước việc Pháp thả quân dù xuống giữa căn cứ. Phần lớn trung đoàn chủ lực khi đó đang chờ ở phía trung du. Vì vậy những ngày đầu bộ đội bị bất ngờ và chịu một số tổn thất.",
+          "facts": [
+            "Ngày 4/10/1947, Bộ Tổng chỉ huy ra mệnh lệnh tác chiến."
+          ],
+          "note": "Ngày họp theo Báo Nhân Dân. Bảo tàng Lịch sử Quốc gia ghi Hội nghị lần thứ tư ngày 17/9 và lần thứ năm sau đó mười ngày.",
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            }
+          ]
+        },
+        {
+          "id": "r1-nha-san",
+          "title": "Nhà sàn người Tày",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình một ngôi nhà sàn của người Tày, kiểu nhà quen thuộc ở vùng núi Việt Bắc.",
+          "body": "Người Tày dựng khung nhà bằng gỗ, ghép các cột và xà với nhau bằng mộng, hiếm khi dùng đinh sắt. Chân cột kê trên đá tảng để gỗ không tiếp xúc với đất ẩm. Gia đình sống trên sàn; phần gầm trước đây thường để nông cụ và nuôi gà, vịt. Bếp lửa đặt trong nhà là chỗ nấu ăn, sưởi ấm và quây quần sau ngày làm việc. Mái nhà khác nhau tùy vùng; ở một số bản tại Thái Nguyên vẫn còn mái ngói âm dương. Mô hình này gợi lại không gian sống của cư dân vùng căn cứ. Nó không phục dựng ngôi nhà của một nhân vật hay cơ quan cụ thể nào.",
+          "facts": [
+            "Khung nhà liên kết bằng mộng gỗ.",
+            "Chân cột kê trên đá tảng."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Nông nghiệp và Môi trường: Nhà sàn người Tày ở Cường Lợi",
+              "url": "https://nongnghiepmoitruong.vn/giu-ban-sac-nguoi-tay-qua-nhung-nep-nha-san-i840353.html"
+            },
+            {
+              "label": "Báo Văn Hóa: Những nếp nhà sàn người Tày",
+              "url": "https://baovanhoa.vn/dan-toc-ton-giao/nhung-nep-nha-san-nguoi-tay-niu-giu-hon-cot-ban-lang-279102.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "title": "Kế hoạch của Pháp",
+      "intro": "Mùa thu năm 1947, quân Pháp huy động hơn 10.000 quân tiến công Việt Bắc. Quân dù đánh vào bên trong, hai cánh quân đường bộ và đường sông khép lại từ hai phía. Kế hoạch dựa nhiều vào tốc độ và bất ngờ.",
+      "items": [
+        {
+          "id": "r2-ke-hoach",
+          "title": "Kế hoạch Léa",
+          "date": "THÁNG 7 – 10.1947",
+          "short": "Tướng Salan soạn kế hoạch bao vây Việt Bắc, nhằm bắt cơ quan lãnh đạo kháng chiến và đánh tan bộ đội chủ lực.",
+          "body": "Kế hoạch do tướng Raoul Salan, chỉ huy quân Pháp ở Bắc Đông Dương, soạn thảo và được Chính phủ Pháp thông qua khoảng giữa năm 1947. Bước một mang tên Léa, tên một ngọn đèo trên đường số 3. Quân dù chiếm Bắc Kạn, Chợ Mới và Chợ Đồn; hai cánh quân đường bộ và đường thủy dự kiến gặp nhau ở Đài Thị, gần Chiêm Hóa, vào ngày 13/10. Bước hai ban đầu gọi là Cloclo, nhằm càn quét vùng quanh Chợ Chu. Ngoài mục tiêu quân sự, phía Pháp còn muốn chặn đường liên lạc qua biên giới Việt – Trung và tạo điều kiện lập một chính phủ khác. Khi bước một không đạt kết quả, bước hai được thay bằng cuộc hành quân Ceinture.",
+          "facts": [
+            "Lực lượng: hơn 10.000 quân, 40 máy bay, 40 tàu xuồng (theo Báo Quân đội nhân dân)."
+          ],
+          "note": "SGK và Báo Nhân Dân (2004) ghi 12.000 quân; một bài của Le Souvenir Français ghi hơn 16.000. Báo Nhân Dân có bài ghi kế hoạch được duyệt tháng 6, Báo Quân đội nhân dân ghi đầu tháng 7.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Wikipedia tiếng Pháp: Opération Léa (đối chiếu)",
+              "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_L%C3%A9a"
+            }
+          ]
+        },
+        {
+          "id": "r2-quan-du",
+          "title": "Quân dù xuống Bắc Kạn",
+          "date": "07.10.1947",
+          "short": "Sáng 7/10, quân Pháp nhảy dù xuống thị xã Bắc Kạn, rồi Chợ Mới. Hôm sau họ xuống Chợ Đồn.",
+          "body": "Lực lượng dù do Trung tá Sauvagnac chỉ huy, khoảng 1.200 người. Họ chiếm thị xã Bắc Kạn ngay trong ngày đầu nhưng không bắt được cơ quan lãnh đạo như dự tính. Theo hồi ký của Đại tá Trần Trọng Trung, Tổng Bí thư Trường Chinh lúc đó đang làm việc ở Bắc Kạn và mấy ngày sau mới về được căn cứ. Cụ Nguyễn Văn Tố, Trưởng ban Thường trực Quốc hội, bị quân Pháp bắt và sát hại ngày 7/10. Ngày 9/10, một đơn vị dù khác xuống Cao Bằng để mở đường cho cánh quân từ Lạng Sơn. Sau thời gian đầu bất ngờ, bộ đội và du kích bao vây, quấy rối các vị trí này.",
+          "facts": [
+            "7/10: Bắc Kạn, Chợ Mới.",
+            "8/10: Chợ Đồn.",
+            "9/10: Cao Bằng."
+          ],
+          "note": "Các nguồn ghi lực lượng dù là 2 hoặc 3 tiểu đoàn. Con số 1.200 người theo tư liệu Pháp.",
+          "sources": [
+            {
+              "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+              "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Nhân Dân: Trưởng ban Thường trực Quốc hội Nguyễn Văn Tố",
+              "url": "https://nhandan.vn/special/Truong-Ban-ThuongtrucQH-NguyenVanTo/index.html"
+            }
+          ]
+        },
+        {
+          "id": "r2-phia-dong",
+          "title": "Cánh quân đường số 4",
+          "date": "07 – 12.10.1947",
+          "short": "Đại tá Beaufre đưa đoàn quân cơ giới từ Lạng Sơn lên Cao Bằng, rồi vòng xuống Bắc Kạn.",
+          "body": "Đây là gọng kìm phía đông, gồm bộ binh, xe thiết giáp, pháo binh và công binh. Tư liệu Pháp ghi khoảng 8.000 người. Đoàn quân theo đường số 4 qua Thất Khê và Đông Khê. Đường bị phá, địa lôi và các trận bắn tỉa làm tốc độ hành quân chậm lại. Ngày 12/10 họ tới Cao Bằng, sau đó một bộ phận đi tiếp theo đường số 3 để bắt liên lạc với quân dù ở Bắc Kạn. Cánh quân tới được các thị xã đã định, nhưng phải để lại nhiều đơn vị giữ đường. Đoạn Lạng Sơn – Cao Bằng vì vậy trở thành nơi bộ đội tổ chức nhiều trận phục kích, trong đó có trận Bông Lau ngày 30/10.",
+          "facts": [
+            "Đến Thất Khê ngày 10/10, Cao Bằng ngày 12/10."
+          ],
+          "sources": [
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+              "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+            },
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+            }
+          ]
+        },
+        {
+          "id": "r2-phia-tay",
+          "title": "Cánh quân sông Lô",
+          "date": "09 – 17.10.1947",
+          "short": "Đại tá Communal dẫn cánh quân đường thủy từ Hà Nội, ngược sông Hồng và sông Lô lên Tuyên Quang.",
+          "body": "Cánh quân phía tây gồm bộ binh, pháo binh và lính thủy, đi trên các tàu đổ bộ. Theo tư liệu Pháp, nước sông Hồng dâng cao khiến đoàn tàu không qua được dưới cầu Long Biên trong hai ngày đầu, nên đến 9/10 mới xuất phát. Trên đường đi, họ gặp kè chắn ở Sóc Đăng và bị đánh ở Bình Ca. Ngày 13/10 đoàn quân tới thị xã Tuyên Quang, muộn so với kế hoạch khép vòng vây cùng ngày ở Đài Thị. Một bộ phận tiếp tục ngược sông Gâm lên Chiêm Hóa và gặp quân dù ở đó ngày 17/10. Từ lúc ấy, mọi chuyến tiếp tế từ Hà Nội đều phải đi qua sông Lô.",
+          "facts": [
+            "Xuất phát từ Hà Nội ngày 9/10.",
+            "Tới Tuyên Quang ngày 13/10."
+          ],
+          "sources": [
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Mémorial national des marins: Chenet, 24/10/1947 (tiếng Pháp)",
+              "url": "https://memorial-national-des-marins.fr/marin/9027-chenet-jean-baptiste-marie.html"
+            },
+            {
+              "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+              "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+            },
+            {
+              "label": "Wikipedia tiếng Pháp: Opération Léa (đối chiếu)",
+              "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_L%C3%A9a"
+            }
+          ]
+        },
+        {
+          "id": "r2-tiep-te",
+          "title": "Bài toán tiếp tế",
+          "date": "THU – ĐÔNG 1947",
+          "short": "Các vị trí của quân Pháp nằm cách xa nhau. Gạo, đạn và quân tăng viện chỉ đi được theo vài con đường, dòng sông.",
+          "body": "Quân dù có thể tới Bắc Kạn trong một buổi sáng, nhưng ở lại nhiều tuần lại là chuyện khác. Lương thực, đạn dược và xăng phải thả dù hoặc chở theo đường số 3, đường số 4 và sông Lô. Các tuyến này dài và nhiều đoạn dễ bị chặn. Phía Việt Nam nhận ra điểm yếu đó khi phân tích tình hình giữa tháng 10. Người dân được vận động cất giấu lương thực, sơ tán, làm vườn không nhà trống để đối phương không lấy được đồ tiếp tế tại chỗ. Từ cuối tháng 10 đến giữa tháng 11, quân Pháp phải rút khỏi nhiều vị trí như Bản Thi, Yên Thịnh, Chợ Đồn, Chợ Rã và Ngân Sơn.",
+          "facts": [
+            "Rút khỏi Chợ Đồn ngày 13/11.",
+            "Rút khỏi Chợ Rã và Ngân Sơn ngày 16/11."
+          ],
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            }
+          ]
+        },
+        {
+          "id": "r2-du",
+          "title": "Dù và thùng tiếp tế",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình dù thả hàng, gợi lại cách quân Pháp đưa người và đồ tiếp tế xuống vùng núi Việt Bắc.",
+          "body": "Đường không giúp quân Pháp vượt qua rừng núi và tạo bất ngờ trong ngày 7/10/1947. Theo tư liệu Pháp, khoảng 35 máy bay được dùng để đưa quân dù và chở hàng tiếp tế cho họ. Cách này nhanh nhưng lượng hàng mỗi chuyến có hạn, lại phụ thuộc vào thời tiết và bãi thả. Khi các đơn vị ở lại lâu ngày, họ vẫn cần đường bộ và đường sông để nhận thêm đạn, gạo, xăng. Hình dáng dù và thùng hàng trong phòng được đơn giản hóa để người xem dễ hình dung. Màu sắc, kích thước và chữ trên thùng không dựa theo một mẫu cụ thể.",
+          "facts": [
+            "Quân dù khoảng 1.200 người, 35 máy bay (tư liệu Pháp)."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+              "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r2-tau-do-bo",
+          "title": "Tàu đổ bộ trên sông",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình tàu đổ bộ mũi phẳng, loại phương tiện đưa quân và xe của Pháp ngược sông Lô.",
+          "body": "Tàu đổ bộ có đáy nông và cửa mũi hạ xuống được, nên có thể áp sát bờ sông không có bến. Hải quân Pháp huy động ba đội tàu xung kích đường sông cho cuộc hành quân. Chuyến đầu gồm ba tàu cỡ lớn loại LCT cùng nhiều xuồng nhỏ như LCM, tới Tuyên Quang ngày 13/10/1947. Trên khúc sông hẹp, tàu phải đi theo luồng nước sâu và khó tránh đạn bắn từ hai bờ. Bảo tàng Lịch sử Quốc gia giới thiệu ảnh xác một chiếc LCT bị pháo binh ta bắn đắm trên sông Lô. Mô hình ở đây chỉ thể hiện dáng chung của loại tàu, không phục dựng con tàu trong bức ảnh.",
+          "facts": [
+            "LCT là tàu đổ bộ chở xe tăng; LCM là xuồng đổ bộ cỡ nhỏ hơn."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Mémorial national des marins: Chenet, 24/10/1947 (tiếng Pháp)",
+              "url": "https://memorial-national-des-marins.fr/marin/9027-chenet-jean-baptiste-marie.html"
+            },
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "title": "Chủ trương và chuẩn bị",
+      "intro": "Trong tuần đầu, ta còn lúng túng. Sau khi có tài liệu thu được ở Cao Bằng và chỉ thị ngày 15/10, Bộ Tổng chỉ huy sắp xếp lại lực lượng, chọn đánh vào các đoàn quân đang di chuyển và đường tiếp tế.",
+      "items": [
+        {
+          "id": "r3-bo-tong",
+          "title": "Bộ Tổng chỉ huy",
+          "date": "THÁNG 10.1947",
+          "short": "Bộ Tổng chỉ huy trực tiếp điều hành chiến dịch. Võ Nguyên Giáp là Chỉ huy trưởng.",
+          "body": "Khi quân dù xuống Bắc Kạn, Võ Nguyên Giáp đang ở Chiêm Hóa, còn Hoàng Văn Thái đang trên đường công tác ở Bắc Kạn. Cả hai về đến cơ quan trong ngày 8/10. Ở nhà, cán bộ tham mưu đã ra lệnh cho Trung đoàn 72 quay lên hướng Bắc Kạn và chuyển cơ quan vào sát chân núi Hồng. Bộ Tổng chỉ huy cân nhắc: nếu dàn quân giữ đất, bộ đội khó chịu được hỏa lực mạnh hơn. Cách được chọn là phản công, dùng phục kích và tập kích đánh từng bộ phận đối phương. Báo Quân đội nhân dân gọi đây là chiến dịch đầu tiên của quân đội ta trong kháng chiến chống Pháp.",
+          "facts": [
+            "Lực lượng ta: 7 trung đoàn bộ binh, 30 đại đội độc lập và dân quân du kích 5 tỉnh."
+          ],
+          "note": "Một bài khác của Báo Quân đội nhân dân ghi 13 trung đoàn, 11 tiểu đoàn chủ lực; cách thống kê có thể khác nhau.",
+          "sources": [
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r3-tai-lieu",
+          "title": "Tài liệu từ Cao Bằng",
+          "date": "09 – 13.10.1947",
+          "short": "Bộ đội bắn rơi một máy bay ở Cao Bằng, thu được bản kế hoạch hành quân. Nguyễn Danh Lộc mang về Bộ Tổng Tham mưu.",
+          "body": "Trưa 9/10/1947, bộ đội ở Cao Bằng bắn rơi một máy bay vận tải Junkers. Trên máy bay có sĩ quan tham mưu Pháp, trong đó có Lambert. Tập tài liệu thu được là bản kế hoạch cuộc hành quân đang diễn ra. Chiến sĩ liên lạc Nguyễn Danh Lộc mang tài liệu về, đi 4 ngày 3 đêm gần như không nghỉ. Tối 13/10, anh tới trạm ở Quán Vuông, báo tin xong thì ngủ thiếp đi. Ngay đêm đó, Tổng Tham mưu trưởng Hoàng Văn Thái cùng cán bộ dịch và nghiên cứu. Ý định của đối phương, tên các chỉ huy, thời gian và địa điểm hành động hiện dần trên bản đồ. Phương án tác chiến được điều chỉnh sau đó.",
+          "facts": [
+            "Máy bay bị bắn rơi lúc 11 giờ 35 phút, theo hồi ký Trần Trọng Trung.",
+            "Tài liệu tới nơi tối 13/10."
+          ],
+          "note": "Báo Nhân Dân ghi tên người đưa tài liệu là Nguyễn Doanh Lộc.",
+          "sources": [
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            }
+          ]
+        },
+        {
+          "id": "r3-chi-thi",
+          "title": "Chỉ thị ngày 15 tháng 10",
+          "date": "15.10.1947",
+          "short": "Ban Thường vụ Trung ương Đảng ra chỉ thị phá cuộc tiến công mùa đông của quân Pháp.",
+          "body": "Chiều 14/10, Ban Thường vụ họp bàn về tình hình sau một tuần chiến đấu. Cuộc họp chỉ ra cả thiếu sót của ta: bộ đội còn thiên về đánh tập trung, du kích chưa mạnh, nhiều đường sá chưa bị phá. Chỉ thị ra ngày 15/10 nhận định quân Pháp phải rải lực lượng trên một địa bàn quá rộng và phụ thuộc vào tiếp tế. Vì vậy cần bao vây các vị trí, cắt đường đi lại, đánh khi đối phương đang di chuyển, đồng thời giữ gìn chủ lực. Các chiến trường khác cũng được yêu cầu hoạt động mạnh để chia bớt sức ép cho Việt Bắc. Một bản của chỉ thị được giới thiệu tại Bảo tàng Lịch sử Quân sự Việt Nam.",
+          "facts": [
+            "Cùng ngày 15/10, Chủ tịch Hồ Chí Minh gửi thư kêu gọi quân dân Việt Bắc."
+          ],
+          "note": "Tên chỉ thị được các nguồn chép hơi khác nhau: “Phải phá” hoặc “Phải phá tan”, “tấn công” hoặc “tiến công”.",
+          "sources": [
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            },
+            {
+              "label": "Thế giới Di sản: Chỉ thị ngày 15/10/1947",
+              "url": "https://thegioidisan.vn/vi/chi-thi-phai-pha-tan-cuoc-tan-cong-mua-dong-cua-giac-phap-va-chien-thang-viet-bac-thu-dong-nam-1947.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            }
+          ]
+        },
+        {
+          "id": "r3-ba-mat-tran",
+          "title": "Ba mặt trận",
+          "date": "THÁNG 10.1947",
+          "short": "Lực lượng được tổ chức trên ba hướng: sông Lô – đường số 2, đường số 3 và đường số 4.",
+          "body": "Mỗi mặt trận nhằm vào một phần của thế bao vây. Ở sông Lô – đường số 2, bộ đội và pháo binh chặn tàu, xe đi giữa Việt Trì và Tuyên Quang. Trên đường số 3, các đơn vị đánh quân Pháp quanh Bắc Kạn và bảo vệ cơ quan Trung ương. Trên đường số 4, mục tiêu là các đoàn xe giữa Lạng Sơn và Cao Bằng. Hoàng Văn Thái phụ trách hướng đường số 3; Võ Nguyên Giáp trực tiếp chỉ đạo đường số 4; Trần Tử Bình cùng các phái viên của Bộ lo hướng sông Lô. Ba mặt trận giúp ta đánh vào từng gọng kìm, thay vì đối đầu với toàn bộ lực lượng Pháp ở một nơi.",
+          "facts": [
+            "Đánh mạnh ở sông Lô và đường số 4 là ưu tiên của Bộ Tổng chỉ huy."
+          ],
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r3-phoi-hop",
+          "title": "Đại đội độc lập",
+          "date": "THÁNG 10.1947",
+          "short": "Khoảng 30 đại đội về hoạt động ở các huyện, 18 tiểu đoàn giữ khả năng cơ động để đánh trận lớn hơn.",
+          "body": "Nguyên tắc tổ chức được tóm tắt là “đại đội độc lập, tiểu đoàn tập trung”. Một số trung đoàn được chia nhỏ. Các đại đội về từng huyện, cùng dân quân du kích quấy rối, phá đường, bao vây vị trí nhỏ và giúp dân sơ tán. Các tiểu đoàn tập trung ở lại các trục đường, đánh phục kích khi có thời cơ. Chẳng hạn, Trung đoàn 72 ở Bắc Kạn giữ Tiểu đoàn 55 để cơ động, phần còn lại chia thành 5 đại đội. Cách bố trí này hợp với trình độ và trang bị của bộ đội lúc đó. Quân Pháp phải phân tán để đối phó, còn ta vẫn có đơn vị sẵn sàng cho những trận như Bông Lau.",
+          "facts": [
+            "18 tiểu đoàn tập trung.",
+            "Khoảng 30 đại đội độc lập."
+          ],
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            }
+          ]
+        },
+        {
+          "id": "r3-ban-lam-viec",
+          "title": "Bàn làm việc tham mưu",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình bàn làm việc với bản đồ, đèn dầu và điện thoại dã chiến, gợi lại đêm nghiên cứu tài liệu 13/10.",
+          "body": "Hồi ký của Đại tá Trần Trọng Trung kể rằng đêm 13/10/1947, các bộ phận vừa dịch tài liệu thu được, vừa làm việc trên một tấm bản đồ Việt Bắc trải rộng. Rất khuya, Hoàng Văn Thái dùng điện thoại báo tóm tắt kết quả cho Võ Nguyên Giáp rồi cho người mang tài liệu sang. Cơ quan sau đó chia thành hai bộ phận: một nhóm gọn nhẹ theo hướng đường số 3, một nhóm ở lại chân núi Hồng giữ liên lạc. Chiếc bàn trong phòng dựa trên lời kể này. Kiểu bàn, đèn và máy điện thoại do nhóm thiết kế lựa chọn, vì hồi ký không mô tả chi tiết đồ vật.",
+          "facts": [
+            "Bộ phận tham mưu đi trước lên đường ngày 20/10/1947."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "title": "Diễn biến chiến dịch",
+      "intro": "Chiến dịch kéo dài 75 ngày, từ 7/10 đến 20/12/1947, theo cách phân kỳ của Báo Quân đội nhân dân. Sa bàn ở giữa phòng cho thấy vị trí ba mặt trận; các bảng quanh tường kể về những trận đánh chính.",
+      "items": [
+        {
+          "id": "r4-sa-ban",
+          "title": "Sa bàn chiến dịch",
+          "date": "07.10 – 20.12.1947",
+          "short": "Sa bàn 3D thể hiện hướng tiến quân của Pháp và hoạt động phản công của ta theo từng mốc thời gian.",
+          "body": "Hãy bắt đầu từ ngày 7/10 và theo dõi ba hướng: quân dù ở Bắc Kạn, cánh quân đường số 4 ở phía đông và đoàn tàu trên sông Lô ở phía tây. Sang nửa sau tháng 10, các trận phục kích xuất hiện trên chính những tuyến đó. Từ cuối tháng 11, hướng di chuyển của quân Pháp đổi về phía đông nam, khi họ rút khỏi nhiều vị trí và càn quét trên đường lui. Mũi tên trên sa bàn chỉ hướng chung của các đơn vị, không phải đường hành quân chính xác từng cây số. Tên địa danh dùng theo thời điểm năm 1947, có thể khác tên hành chính hiện nay.",
+          "facts": [
+            "Ba hướng nên theo dõi: Bắc Kạn, đường số 4 và sông Lô."
+          ],
+          "note": "Sa bàn là mô hình minh họa được dựng lại cho bảo tàng, không phải sa bàn dùng trong chiến dịch.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            }
+          ]
+        },
+        {
+          "id": "r4-hai-dot",
+          "title": "Hai đợt chiến đấu",
+          "date": "07.10 – 20.12.1947",
+          "short": "Đợt một từ 7/10 đến 20/11. Đợt hai từ 21/11 đến 20/12.",
+          "body": "Trong đợt một, quân Pháp thực hiện kế hoạch Léa. Họ chiếm được các thị xã, nhưng hai cánh quân đông và tây không khép được vòng vây ở Đài Thị theo thời hạn. Bộ đội dần chuyển từ bị động sang chủ động, đánh vào đường tiếp tế. Giữa tháng 11, quân Pháp rút khỏi một số vị trí phía bắc. Đợt hai trùng với cuộc hành quân Ceinture, có nghĩa là vành đai. Quân Pháp càn quét vùng Tuyên Quang – Thái Nguyên – Việt Trì – Phủ Lạng Thương, đồng thời đưa dần lực lượng về xuôi. Đến ngày 19/12, phần lớn quân Pháp đã rời Việt Bắc.",
+          "facts": [
+            "Tổng cộng 75 ngày, tính cả ngày đầu và ngày cuối."
+          ],
+          "note": "Tư liệu Pháp chia theo cuộc hành quân: Léa kết thúc giữa tháng 11, Ceinture từ 19/11 đến 14/12.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            }
+          ]
+        },
+        {
+          "id": "r4-bac-kan",
+          "title": "Hướng Bắc Kạn",
+          "date": "15.10 – 15.12.1947",
+          "short": "Bộ đội tập kích Chợ Mới, Chợ Đồn, Phủ Thông và phục kích ở Đèo Giàng trên đường số 3.",
+          "body": "Sau khi quân dù chiếm các thị trấn, bộ đội và du kích đánh quấy rối liên tục để họ khó mở rộng ra ngoài. Ngày 15/10, ta đánh vào Chợ Mới; ngày 21/10 đánh Chợ Đồn. Quân Pháp rút khỏi Chợ Đồn ngày 13/11. Đêm 30/11, bộ đội cùng du kích Bắc Kạn tập kích đồn Phủ Thông, diệt khoảng 50 quân. Báo Nhân Dân coi đây là lần đầu trên hướng này đối phương bị đánh thiệt hại ngay trong công sự. Ngày 15/12, trận phục kích ở Đèo Giàng phá hủy 17 xe. Các trận này không lớn, nhưng khiến việc giữ đường số 3 ngày càng tốn kém.",
+          "facts": [
+            "Chợ Mới: 15/10.",
+            "Chợ Đồn: 21/10.",
+            "Phủ Thông: 30/11. Đèo Giàng: 15/12."
+          ],
+          "note": "Số thiệt hại theo Báo Nhân Dân. Tư liệu Pháp cho rằng trận Chợ Mới ngày 15/10 không thành công.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r4-song-lo",
+          "title": "Những trận trên sông Lô",
+          "date": "23.10 – 10.11.1947",
+          "short": "Pháo binh và bộ binh phục kích tàu Pháp ở Khoan Bộ, Đoan Hùng và Khe Lau.",
+          "body": "Ngày 23/10, ta đánh đoàn tàu Pháp ở Khoan Bộ. Hôm sau, một đoàn năm tàu từ Tuyên Quang xuôi xuống để ứng cứu thì lọt vào trận địa ở Đoan Hùng. Pháo đặt sát bờ, bắn chìm hai tàu và làm hỏng hai chiếc khác, theo Báo Nhân Dân. Ngày 10/11, tại Khe Lau, nơi sông Gâm gặp sông Lô, pháo binh tiếp tục đánh một đoàn tàu từ Chiêm Hóa về. Báo Tuyên Quang ghi hai tàu và một ca nô bị bắn chìm. Ba trận đánh làm tuyến đường thủy phía tây trở nên nguy hiểm và gây khó cho việc tiếp tế cánh quân ở Tuyên Quang.",
+          "facts": [
+            "Khoan Bộ: 23/10.",
+            "Đoan Hùng: 24/10.",
+            "Khe Lau: 10/11."
+          ],
+          "note": "Số tàu ở Đoan Hùng được ghi khác nhau: 2 chìm, 2 hỏng; hoặc 2 chìm, 3 cháy. Tư liệu Pháp ghi mất một xuồng LCM và 38 người chết.",
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            },
+            {
+              "label": "Báo Tuyên Quang: Trận Khe Lau",
+              "url": "https://baotuyenquang.com.vn/khe-lau-%E2%80%93-chien-thang-gion-gia-tren-mat-tran-song-lo-177319.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Kỷ niệm 60 năm chiến thắng sông Lô",
+              "url": "https://nhandan.vn/ocop/ky-niem-60-nam-ngay-chien-thang-song-lo-post445465.html"
+            }
+          ]
+        },
+        {
+          "id": "r4-bong-lau",
+          "title": "Phục kích đèo Bông Lau",
+          "date": "30.10.1947",
+          "short": "Tiểu đoàn 374, Trung đoàn 11 phục kích đoàn xe Pháp trên đường số 4, đoạn Bản Sao – đèo Bông Lau.",
+          "body": "Đoạn đường qua đèo Bông Lau hẹp và quanh co. Đoàn xe phải đi nối đuôi nhau, khó quay đầu khi bị chặn. Bộ đội chọn chỗ này để bố trí trận địa, có pháo binh và súng ba-dô-ca hỗ trợ bộ binh. Khi đoàn khoảng 30 xe lọt vào, hỏa lực đánh vào đầu và đuôi rồi bộ binh xung phong vào giữa. Báo Nhân Dân ghi 27 xe bị phá hủy, hàng trăm quân Pháp bị diệt và bị bắt. Trận đánh cho thấy một đơn vị cỡ tiểu đoàn có thể thắng đoàn xe cơ giới nếu chuẩn bị kỹ và giữ được bí mật. Tên Bông Lau sau đó gắn với Tiểu đoàn 374.",
+          "facts": [
+            "Đoàn xe khoảng 30 chiếc.",
+            "27 xe bị phá hủy (Báo Nhân Dân)."
+          ],
+          "note": "Bảo tàng Lịch sử Quốc gia ghi 33 xe, gần 300 quân. Tư liệu Pháp ghi 21 người chết. Có nguồn tính trận đánh từ đêm 29 rạng ngày 30/10.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Pháo binh lập công ở đèo Bông Lau",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/phao-binh-lap-cong-o-deo-bong-lau-257795"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            }
+          ]
+        },
+        {
+          "id": "r4-dot-hai",
+          "title": "Đánh địch rút lui",
+          "date": "21.11 – 20.12.1947",
+          "short": "Quân Pháp rời Tuyên Quang, Chợ Chu, Định Hóa. Bộ đội bám theo, đánh trên các đường rút.",
+          "body": "Đêm 21 rạng 22/11, cánh quân Communal bí mật rời thị xã Tuyên Quang, đi về Bình Ca và Sơn Dương. Các đơn vị khác càn quét quanh Chợ Chu, Võ Nhai và Đại Từ. Ngày 26/11, quân dù xuống Tràng Xá, lùng sục khu vực có cơ quan tham mưu, nhưng cán bộ đã kịp đốt lán và rút vào rừng. Bộ đội đánh ở Đèo Khế, Phan Lương, Phủ Thông và Đèo Giàng. Tuy vậy ta theo dõi đối phương chưa chặt, bỏ lỡ một số cơ hội đánh lớn khi họ rút. Quân Pháp rời Định Hóa ngày 6/12, Võ Nhai ngày 7/12.",
+          "facts": [
+            "Rời Tuyên Quang: đêm 21 rạng 22/11.",
+            "Rời Định Hóa: 6/12."
+          ],
+          "note": "Báo Nhân Dân ghi quân Pháp rút khỏi Tuyên Quang đêm 22/11.",
+          "sources": [
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "title": "Nhân vật và hiện vật",
+      "intro": "Phòng này gặp lại một số người chỉ huy và nhìn gần đồ dùng của người lính năm 1947. Vũ khí, máy móc, quần áo ở đây là mô hình minh họa; phần thuyết minh ghi rõ điều gì có tư liệu, điều gì chỉ là lời kể.",
+      "items": [
+        {
+          "id": "r5-ho-chi-minh",
+          "title": "Chủ tịch Hồ Chí Minh",
+          "date": "VIỆT BẮC, 1947",
+          "short": "Từ ATK Định Hóa, Chủ tịch Hồ Chí Minh cùng Trung ương lãnh đạo kháng chiến và viết Sửa đổi lối làm việc.",
+          "body": "Chủ tịch Hồ Chí Minh đến đồi Khau Tý ngày 20/5/1947. Khi quân Pháp tiến công, Người cùng Ban Thường vụ bàn cách đối phó ngay trong đêm 7/10. Trong thư gửi quân dân Việt Bắc, Người ví thế bao vây của Pháp với một cái ô: Bắc Kạn ở giữa, hai gọng kìm là hai cánh quân; gọng kìm gãy thì chiếc ô sẽ rách. Hình ảnh đó giúp người đọc bình thường hiểu được kế hoạch của đối phương. Cũng trong tháng 10, Người viết xong Sửa đổi lối làm việc, tài liệu về cách làm việc và rèn luyện của cán bộ, ký bút danh X.Y.Z.",
+          "facts": [
+            "Bút danh X.Y.Z. trên cuốn Sửa đổi lối làm việc (tháng 10/1947)."
+          ],
+          "note": "hochiminh.vn và Báo Nhân Dân ghi thư kêu gọi ngày 15/10; Bảo tàng Lịch sử Quốc gia ghi 8/10.",
+          "sources": [
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Việt Bắc – Thủ đô gió ngàn",
+              "url": "https://baotanglichsu.vn/vi/Articles/3090/72749/thong-tin-bao-chi-trung-bay-chuyen-dje-viet-bac-thu-djo-gio-ngan.html"
+            },
+            {
+              "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+              "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+            }
+          ]
+        },
+        {
+          "id": "r5-vo-nguyen-giap",
+          "title": "Võ Nguyên Giáp",
+          "date": "CHỈ HUY TRƯỞNG CHIẾN DỊCH",
+          "short": "Tổng chỉ huy Võ Nguyên Giáp là Chỉ huy trưởng chiến dịch và trực tiếp chỉ đạo mặt trận đường số 4.",
+          "body": "Ngày 7/10/1947, Võ Nguyên Giáp đang đi công tác ở Tuyên Quang và có mặt tại Chiêm Hóa. Chiều 8/10 ông về đến cơ quan, cùng Hoàng Văn Thái đánh giá tình hình. Ông chỉ đạo thực hiện cách tổ chức “đại đội độc lập, tiểu đoàn tập trung” và theo dõi hướng đường số 4, nơi diễn ra trận Bông Lau. Ngày 22/12, tại thị xã Tuyên Quang, ông đọc Nhật lệnh trong lễ mừng chiến thắng. Một tháng sau, ngày 20/1/1948, Chủ tịch Hồ Chí Minh ký Sắc lệnh số 110-SL phong ông quân hàm Đại tướng. Vì vậy trong thời gian chiến dịch, chức vụ đúng của ông là Tổng chỉ huy.",
+          "facts": [
+            "Được phong Đại tướng ngày 20/1/1948, sau chiến dịch."
+          ],
+          "sources": [
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "TTXVN: Chiến thắng sông Lô",
+              "url": "https://nvsk.vnanet.vn/chien-thang-song-lo-ban-hung-ca-bat-diet-1-39411.vna"
+            },
+            {
+              "label": "Báo Nhân Dân: Bác Hồ với Đại tướng Võ Nguyên Giáp",
+              "url": "https://special.nhandan.vn/Bac-Ho-voi-Dai-tuong-Vo-Nguyen-Giap/index.html"
+            }
+          ]
+        },
+        {
+          "id": "r5-hoang-van-thai",
+          "title": "Hoàng Văn Thái",
+          "date": "TỔNG THAM MƯU TRƯỞNG",
+          "short": "Tổng Tham mưu trưởng Hoàng Văn Thái chỉ huy mặt trận Bắc Kạn – đường số 3 trong chiến dịch.",
+          "body": "Hoàng Văn Thái là một trong 34 đội viên đầu tiên của Đội Việt Nam Tuyên truyền Giải phóng quân. Sau Cách mạng tháng Tám, ông được giao thành lập và đứng đầu Bộ Tổng Tham mưu. Khi quân Pháp nhảy dù, ông đang trên đường công tác ở Bắc Kạn, sẩm tối 8/10 mới về tới cơ quan. Đêm 13/10, ông triệu tập cán bộ nghiên cứu bản kế hoạch thu được từ Cao Bằng. Sau đó ông phụ trách hướng Bắc Kạn – đường số 3 và đi cùng bộ phận tham mưu gọn nhẹ ra phía trước. Đầu tháng 11, ông chủ trì soạn một bản huấn lệnh nhằm đẩy mạnh chiến tranh du kích.",
+          "facts": [
+            "Là người cầm cờ trong lễ thành lập Đội Việt Nam Tuyên truyền Giải phóng quân, 22/12/1944."
+          ],
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Đại tướng Hoàng Văn Thái",
+              "url": "https://special.nhandan.vn/hoang-van-thai/index.html"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            }
+          ]
+        },
+        {
+          "id": "r5-phao-binh",
+          "title": "Pháo binh sông Lô",
+          "date": "MẶT TRẬN SÔNG LÔ",
+          "short": "Pháo được đưa sát bờ sông và bắn thẳng vào tàu. Pháo binh cùng bộ binh, du kích giữ hai bờ sông Lô.",
+          "body": "Pháo của ta trong chiến dịch rất ít: Báo Pháp luật Việt Nam ghi bốn khẩu cỡ 75 mm và 70 mm trên toàn địa bàn. Bắn từ xa vào tàu đang chạy rất khó trúng, nên các pháo thủ chọn cách “đặt gần, bắn thẳng”. Tại Đoan Hùng, bộ đội dựng thêm trận địa giả để máy bay và tàu Pháp bắn nhầm. TTXVN còn thuật lại việc người dân Chí Đám và Hữu Đô sơn đen quả bưởi, thả xuống sông làm thủy lôi giả. Bảo tàng Lịch sử Quốc gia giới thiệu ảnh các chiến sĩ pháo binh Trung đoàn Sông Lô và xác một tàu LCT trên sông.",
+          "facts": [
+            "“Đặt gần, bắn thẳng” là cách đánh được áp dụng ở sông Lô."
+          ],
+          "sources": [
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "TTXVN: Chiến thắng sông Lô",
+              "url": "https://nvsk.vnanet.vn/chien-thang-song-lo-ban-hung-ca-bat-diet-1-39411.vna"
+            },
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+            }
+          ]
+        },
+        {
+          "id": "r5-bazooka",
+          "title": "Súng ba-dô-ca",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình súng chống tăng kiểu bazooka. Loại súng ta chế tạo theo mẫu Mỹ được đưa ra mặt trận từ đầu năm 1947.",
+          "body": "Từ tháng 11/1946, Trần Đại Nghĩa và ngành quân giới nghiên cứu súng, đạn theo mẫu bazooka của Mỹ. Nhiều lần thử đầu thất bại; đến tháng 2/1947 mới có kết quả. Rạng sáng 3/3/1947, mười quả đạn vừa lắp xong được chuyển ra mặt trận Chương Mỹ và được báo chí ghi là bắn cháy hai xe tăng. Trong chiến dịch Việt Bắc, Báo Quân đội nhân dân nhắc tới hỏa lực ba-dô-ca ở trận Bông Lau. Một số bài báo viết loại súng này bắn chìm tàu trên sông Lô, nhưng không nêu rõ trận nào. Phần lớn nguồn khác ghi công chính cho pháo binh, nên bảo tàng giữ chi tiết đó ở mức tham khảo.",
+          "facts": [
+            "Nghiên cứu: 11/1946. Có kết quả: 2/1947.",
+            "Dùng trong chiến đấu: 3/3/1947."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Báo Đại Đoàn Kết: Giáo sư Trần Đại Nghĩa",
+              "url": "https://daidoanket.vn/giao-su-vien-si-tran-dai-nghia-nha-khoa-hoc-kiet-xuat-cua-viet-nam-10022016.html"
+            },
+            {
+              "label": "Báo Lâm Đồng: Từ bazooka Trần Đại Nghĩa đến PNA-2",
+              "url": "https://baolamdong.vn/tu-bazooka-tran-dai-nghia-den-phao-nhiet-ap-pna-2-80-nam-tu-chu-vu-khi-cua-quan-gioi-viet-nam-479412.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Pháo binh lập công ở đèo Bông Lau",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/phao-binh-lap-cong-o-deo-bong-lau-257795"
+            }
+          ]
+        },
+        {
+          "id": "r5-sung-truong",
+          "title": "Súng trường",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình một khẩu súng trường. Bộ đội những năm đầu kháng chiến dùng lẫn nhiều loại súng của các nước.",
+          "body": "Đầu kháng chiến, bộ đội chưa có một kiểu súng thống nhất. Báo Quân đội nhân dân mô tả ở Hà Nội cuối năm 1946 có súng Lebel, Berthier của Pháp, Arisaka của Nhật, Mauser của Đức và nhiều loại khác. Mỗi tiểu đội khi đó chỉ có 3 đến 4 súng trường, còn lại là dao găm, mã tấu. Nhiều súng đã cũ, đạn mỗi loại một khác nên việc cung cấp rất khó. Tư liệu này nói về Hà Nội, không phải số liệu của các đơn vị ở Việt Bắc. Cuối chiến dịch, Báo Quân đội nhân dân ghi ta thu được hơn 2.000 súng bộ binh, một nguồn bổ sung đáng kể cho bộ đội.",
+          "facts": [
+            "Hơn 2.000 súng bộ binh thu được trong chiến dịch."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc và không phục dựng khẩu súng của một nhân vật cụ thể.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Vũ khí trong 60 ngày đêm ở Hà Nội",
+              "url": "https://www.qdnd.vn/ky-niem-75-nam-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-22-12-1944-22-12-2019-va-30-nam-ngay-hoi-quoc-phong-toan-dan-22-12-1989-22-12-2019/tu-lieu-hien-vat/nhung-vu-khi-trong-60-ngay-dem-chien-dau-tai-ha-noi-605687"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r5-dien-dai",
+          "title": "Máy vô tuyến dã chiến",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình máy thu phát vô tuyến. Năm 1947, điện đài còn hiếm; nhiều tin quan trọng vẫn do người mang đi.",
+          "body": "Quân đội có cơ quan thông tin riêng từ sau tháng 8/1945, do Hoàng Đạo Thúy phụ trách. Những ngày đầu, bộ phận này phải tìm gom máy móc sẵn có, trong đó có một bộ điện đài 20 W và máy thu phát MK2, rồi cải tiến để dùng. Trong chiến dịch, cơ quan tham mưu ở chân núi Hồng giữ liên lạc qua các trạm đặt tại Quán Vuông và Yên Thông. Nhưng bản kế hoạch thu được ở Cao Bằng lại đến nơi nhờ đôi chân của liên lạc viên Nguyễn Danh Lộc, sau 4 ngày 3 đêm. Mô hình chỉ gợi hình dáng một máy dã chiến, không xác định kiểu máy đã dùng trong chiến dịch.",
+          "facts": [
+            "Trạm liên lạc được nhắc trong hồi ký: Quán Vuông, Yên Thông."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Hoàng Đạo Thúy và ngành thông tin",
+              "url": "https://qdnd.vn/phong-su-dieu-tra/ky-su-nhan-vat/hoang-dao-thuy-nguoi-anh-ca-cua-bo-doi-thong-tin-lien-lac-477936"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            }
+          ]
+        },
+        {
+          "id": "r5-dep-lop",
+          "title": "Dép lốp cao su",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình đôi dép cắt từ lốp xe, loại dép bền và dễ sửa mà bộ đội dùng trong những năm kháng chiến.",
+          "body": "Đế dép cắt từ lốp ô tô hỏng, quai làm bằng cao su và luồn qua các khe trên đế. Cao su giãn nở giữ chặt quai, không cần keo. Dép nhẹ, rửa qua nước là sạch bùn, hợp với đường rừng. Theo cách kể phổ biến, đôi dép lốp đầu tiên ra đời năm 1947 từ lốp một xe quân sự Pháp bị phục kích ở Việt Bắc và được tặng Chủ tịch Hồ Chí Minh. Nhưng trên Báo Nhân Dân, Đại tá Hà Văn Lâu kể ông đã cho làm thử dép từ săm lốp ô tô ở chiến khu Hòa Mỹ, Thừa Thiên, từ tháng 3/1947, trước chiến dịch này. Hiện chưa đủ tài liệu gốc để khẳng định đôi dép đầu tiên làm ở đâu.",
+          "facts": [
+            "Quai được giữ bằng độ giãn của cao su, không dùng keo."
+          ],
+          "note": "Mô hình minh họa, không phải hiện vật gốc và không phải đôi dép của Chủ tịch Hồ Chí Minh. Nguồn gốc năm 1947 là lời kể, chưa thống nhất.",
+          "sources": [
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Đời sống người lính Việt Minh (tiếng Anh)",
+              "url": "https://baotanglichsu.vn/en/Articles/3181/16207/viet-minh-soldiers-daily-life-in-the-resistant-war-against-french-colonists-in-1945-1954.html"
+            },
+            {
+              "label": "Báo Đại biểu Nhân dân: Trưng bày về đôi dép Bác Hồ",
+              "url": "https://daibieunhandan.vn/huyen-thoai-buoc-chan-ton-vinh-doi-dep-bac-ho-10383479.html"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Đôi dép Bác Hồ",
+              "url": "https://baophapluat.vn/doi-dep-bac-ho-huyen-thoai-buoc-chan-post476694.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Gặp tác giả đôi dép râu",
+              "url": "https://nhandan.vn/chinhtri/item/8475602-.html"
+            }
+          ]
+        },
+        {
+          "id": "r5-ao-tran-thu",
+          "title": "Áo trấn thủ và mũ nan",
+          "date": "MÔ HÌNH MINH HỌA",
+          "short": "Mô hình áo chần bông không tay và mũ đan bằng nan tre, hai món đồ gắn với hình ảnh bộ đội chống Pháp.",
+          "body": "Áo trấn thủ là áo ngắn, cổ tròn, không tay, gồm hai lớp vải chần bông hình quả trám. Theo Bảo tàng Lịch sử Quốc gia, bộ đội có loại áo này vào mùa đông cuối năm 1947. Khi thiếu bông, người ta độn vỏ cây sui hoặc lông vịt. Mũ nan được bộ đội tự đan bằng tre, giang từ khoảng tháng 2/1947, che được mưa nắng nhưng không chống được đạn. Đến năm 1948, Cục Quân nhu mới cấp vải bọc mũ. Vì thế người lính trong chiến dịch ăn mặc chưa đồng đều; nhiều người vẫn dùng quần áo mang từ nhà. Bộ đồ ở đây là hình ảnh tiêu biểu của cả thời kỳ, không đại diện cho mọi đơn vị năm 1947.",
+          "facts": [
+            "Mũ nan: khoảng tháng 2/1947.",
+            "Vải bọc mũ được cấp từ năm 1948."
+          ],
+          "note": "Mô hình minh họa dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Đời sống người lính Việt Minh (tiếng Anh)",
+              "url": "https://baotanglichsu.vn/en/Articles/3181/16207/viet-minh-soldiers-daily-life-in-the-resistant-war-against-french-colonists-in-1945-1954.html"
+            },
+            {
+              "label": "Văn hóa và Phát triển: Mũ nan tre bọc vải",
+              "url": "https://vanhoavaphattrien.vn/mu-nam-tre-boc-vai-nguy-trang-bieu-tuong-cua-bo-doi-cu-ho-trong-khang-chien-chong-phap-co-tu-khi-nao-a24293.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "title": "Kết quả và ý nghĩa",
+      "intro": "Quân Pháp rút phần lớn lực lượng mà không bắt được cơ quan lãnh đạo hay đánh tan chủ lực ta. Chiến tranh còn kéo dài gần bảy năm. Phòng này trình bày kết quả, tổn thất, bài học và nơi ghi nhớ chiến dịch.",
+      "items": [
+        {
+          "id": "r6-ket-thuc",
+          "title": "Kết thúc chiến dịch",
+          "date": "20.12.1947",
+          "short": "Ngày 19/12, phần lớn quân Pháp đã rút khỏi Việt Bắc. Báo Quân đội nhân dân lấy ngày 20/12 làm mốc kết thúc.",
+          "body": "Sau hơn hai tháng, quân Pháp rời phần lớn vùng căn cứ. Họ vẫn giữ thị xã Bắc Kạn, Cao Bằng và một số vị trí dọc đường số 3, đường số 4. Vì vậy không nên hiểu rằng toàn bộ vùng biên giới đã được giải phóng; tình hình này còn kéo dài đến chiến dịch Biên giới năm 1950. Các mục tiêu lớn của cuộc hành quân đều không đạt: cơ quan lãnh đạo không bị bắt, chủ lực không bị đánh tan, căn cứ vẫn tồn tại. Ngày 22/12, lễ mừng chiến thắng được tổ chức tại thị xã Tuyên Quang, đúng ba năm sau ngày thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+          "facts": [
+            "19/12: phần lớn quân Pháp đã rút.",
+            "20/12: mốc kết thúc dùng trong bảo tàng."
+          ],
+          "note": "SGK thường nhắc ngày 19/12, ngày phần lớn quân Pháp rút. Bảo tàng Lịch sử Quốc gia ghi chiến dịch kết thúc ngày 22/12.",
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "TTXVN: Chiến thắng sông Lô",
+              "url": "https://nvsk.vnanet.vn/chien-thang-song-lo-ban-hung-ca-bat-diet-1-39411.vna"
+            },
+            {
+              "label": "VietJack: Trả lời câu hỏi SGK Lịch sử 12, trang 135",
+              "url": "https://vietjack.com/giai-lich-su-lop-12/tra-loi-cau-hoi-lich-su-12-bai-18-trang-135.jsp"
+            },
+            {
+              "label": "Bảo tàng Lịch sử Quốc gia: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+            }
+          ]
+        },
+        {
+          "id": "r6-can-cu",
+          "title": "Căn cứ được giữ vững",
+          "date": "KẾT QUẢ",
+          "short": "Các cơ quan lãnh đạo và bộ đội chủ lực được bảo toàn, dù ta mất người và một số kho tàng, công xưởng.",
+          "body": "Bảo vệ cơ quan đầu não và giữ gìn chủ lực là hai yêu cầu chính của phản công, và cả hai đều đạt được. Việt Bắc tiếp tục là nơi làm việc của Trung ương Đảng và Chính phủ cho đến khi kháng chiến kết thúc. Cái giá không nhỏ. Cụ Nguyễn Văn Tố bị sát hại ngay ngày đầu. Quân Pháp phá được một số kho tàng, công xưởng trong vùng căn cứ. Theo số liệu Việt Nam, 260 cán bộ, chiến sĩ hy sinh và 168 người bị thương. Con số này không gồm dân thường. Nguồn nước ngoài đưa ra số thiệt hại của phía Việt Nam cao hơn nhiều.",
+          "facts": [
+            "Ta: 260 người hy sinh, 168 người bị thương (Báo Nhân Dân)."
+          ],
+          "note": "Wikipedia tiếng Pháp dẫn tài liệu lưu trữ quân đội Pháp: 793 người chết và 168 người bị bắt trong hai cuộc hành quân Léa, Ceinture.",
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+              "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Báo Nhân Dân: Trưởng ban Thường trực Quốc hội Nguyễn Văn Tố",
+              "url": "https://nhandan.vn/special/Truong-Ban-ThuongtrucQH-NguyenVanTo/index.html"
+            },
+            {
+              "label": "Wikipedia tiếng Pháp: Opération Léa (đối chiếu)",
+              "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_L%C3%A9a"
+            }
+          ]
+        },
+        {
+          "id": "r6-ke-hoach-that-bai",
+          "title": "Kế hoạch đánh nhanh thất bại",
+          "date": "SAU THÁNG 12.1947",
+          "short": "Quân Pháp không kết thúc được chiến tranh bằng một đòn lớn và phải chuyển sang đánh kéo dài.",
+          "body": "Trước cuộc hành quân, tướng Salan cho rằng ba tuần là đủ để phá cơ quan đầu não của Việt Minh. Kết quả không như vậy. Sau tháng 12/1947, phía Pháp chuyển sang giữ vùng đã chiếm, lập đồn bốt dọc đường và tìm cách xây dựng lực lượng người Việt. Sách giáo khoa gọi hướng này là “dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh”. Phía Việt Nam có thêm thời gian xây dựng bộ đội và phát triển du kích ở vùng sau lưng đối phương. Một bài viết của Le Souvenir Français cũng nhận định Léa và Ceinture là thất bại, vì chính quyền kháng chiến không bị phá vỡ.",
+          "facts": [
+            "Pháp chuyển từ “đánh nhanh, thắng nhanh” sang đánh lâu dài."
+          ],
+          "sources": [
+            {
+              "label": "VietJack: Tóm tắt bài 18 SGK Lịch sử 12",
+              "url": "https://vietjack.com/giai-bai-tap-lich-su-12/nhung-nam-dau-cua-cuoc-khang-chien-toan-quoc-chong-thuc-dan-phap-1946-1950.jsp"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+              "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            }
+          ]
+        },
+        {
+          "id": "r6-bai-hoc",
+          "title": "Bài học từ địa hình",
+          "date": "NHÌN LẠI CHIẾN DỊCH",
+          "short": "Bộ đội chọn đánh khi đối phương đang di chuyển. Cách làm này hợp với núi rừng và với trang bị còn thiếu.",
+          "body": "Ở Bông Lau, đường đèo buộc đoàn xe đi thành hàng dài. Trên sông Lô, luồng nước hẹp buộc tàu đi gần bờ. Bộ đội không cần mạnh hơn đối phương ở mọi nơi, chỉ cần đủ mạnh tại một điểm và đúng lúc. Muốn vậy phải biết rõ đường đi, giữ bí mật và phối hợp với người dân tại chỗ. Chiến dịch cũng để lộ hạn chế: phán đoán sai hướng quân dù, theo dõi đối phương chưa sát, chưa quen đánh truy kích. Ngay trong tháng 12, cơ quan tham mưu đã tập hợp báo cáo để viết tài liệu rút kinh nghiệm. Bản huấn lệnh này được gửi cho các chiến trường ngày 6/2/1948.",
+          "facts": [
+            "Hội nghị quân sự rút kinh nghiệm họp ngày 16/12/1947."
+          ],
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+            },
+            {
+              "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+              "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+            },
+            {
+              "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+              "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Pháo binh lập công ở đèo Bông Lau",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/phao-binh-lap-cong-o-deo-bong-lau-257795"
+            }
+          ]
+        },
+        {
+          "id": "r6-ky-uc",
+          "title": "Tượng đài sông Lô",
+          "date": "ĐOAN HÙNG, PHÚ THỌ",
+          "short": "Tượng đài Chiến thắng sông Lô xây năm 1987 trên núi Đồn, gần nơi sông Chảy đổ vào sông Lô.",
+          "body": "Công trình được dựng nhân 40 năm trận Đoan Hùng. Phần đài cao 26 m, nhóm tượng cao 7 m gồm năm nhân vật đại diện cho các lực lượng tham gia trận đánh. Tám bức phù điêu quanh đài kể về chiến thắng và quê hương Đoan Hùng. Từ đỉnh núi có thể nhìn bao quát ngã ba sông. Lưng chừng núi có nhà trưng bày hiện vật. Di tích được công nhận cấp quốc gia ngày 27/9/1997. Trận sông Lô cũng đi vào âm nhạc qua Trường ca Sông Lô của Văn Cao. Tại một hội thảo năm 2024, các nhà nghiên cứu đề nghị xác định chính xác hơn nơi đặt pháo và trận địa nghi binh.",
+          "facts": [
+            "Đài cao 26 m, nhóm tượng cao 7 m.",
+            "Di tích cấp quốc gia từ 27/9/1997."
+          ],
+          "sources": [
+            {
+              "label": "Tiền Phong: Tượng đài Chiến thắng sông Lô",
+              "url": "https://tamviet.tienphong.vn/trang-nghiem-di-tich-tuong-dai-chien-thang-song-lo-post1394531.tpo"
+            },
+            {
+              "label": "Báo Nhân Dân: Hội thảo về di tích chiến thắng sông Lô",
+              "url": "https://nhandan.vn/phat-huy-gia-tri-di-tich-chien-thang-song-lo-post848470.html"
+            },
+            {
+              "label": "TTXVN: Chiến thắng sông Lô",
+              "url": "https://nvsk.vnanet.vn/chien-thang-song-lo-ban-hung-ca-bat-diet-1-39411.vna"
+            }
+          ]
+        },
+        {
+          "id": "r6-tuong-dai",
+          "title": "Bia chiến thắng",
+          "date": "MÔ HÌNH TƯỢNG TRƯNG",
+          "short": "Tấm bia do bảo tàng số thiết kế để kết thúc lối tham quan. Đây không phải bản sao của một tượng đài có thật.",
+          "body": "Bảo tàng đặt tấm bia ở phòng cuối để người xem dừng lại trước khi rời đi. Hình khối của bia mang tính tượng trưng và không lấy mẫu từ Tượng đài Chiến thắng sông Lô ở Đoan Hùng. Chiến dịch được nhớ tới qua tên những trận đánh như Bông Lau, Đoan Hùng, Khe Lau. Phía sau các tên gọi ấy là bộ đội, dân quân, người đưa tin và người dân đã sơ tán, giấu lương thực, giúp bộ đội giữ đường, giữ sông. Báo Nhân Dân ghi 260 cán bộ, chiến sĩ hy sinh trong chiến dịch. Nếu muốn đến một nơi tưởng niệm có thật, bạn có thể xem phần giới thiệu tượng đài ở Đoan Hùng trong cùng phòng.",
+          "facts": [],
+          "note": "Mô hình tượng trưng dựng bằng máy tính, không phải hiện vật gốc.",
+          "sources": [
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Tiền Phong: Tượng đài Chiến thắng sông Lô",
+              "url": "https://tamviet.tienphong.vn/trang-nghiem-di-tich-tuong-dai-chien-thang-song-lo-post1394531.tpo"
+            }
+          ]
+        },
+        {
+          "id": "r6-con-so",
+          "title": "Chiến dịch qua những con số",
+          "date": "07.10 – 20.12.1947",
+          "short": "Số liệu chính theo Báo Quân đội nhân dân và Báo Nhân Dân. Sách giáo khoa và phía Pháp có số khác.",
+          "body": "Các con số trong bảng lấy từ Báo Quân đội nhân dân và Báo Nhân Dân. Hai nguồn này còn ghi 255 xe bị phá hủy, 25 khẩu pháo cỡ 20–105 mm và hơn 2.000 súng bộ binh bị thu. Số “loại khỏi vòng chiến đấu” gồm cả người chết, bị thương và ra hàng, nên không phải là số người chết. Sách học phổ thông thường dùng số thấp hơn: hơn 6.000 quân, 16 máy bay, 11 tàu chiến và ca nô. Phía Pháp công bố thiệt hại của mình thấp hơn rất nhiều. Khác biệt này thường gặp trong thống kê chiến tranh, vì mỗi bên có cách đếm và mục đích công bố riêng.",
+          "facts": [
+            "Sách học: hơn 6.000 quân, 16 máy bay, 11 tàu chiến và ca nô.",
+            "Hồi ký tướng Salan: 40 chết, 40 mất tích, 580 bị thương."
+          ],
+          "note": "Khi làm bài theo SGK, hãy dùng số trong sách. Số liệu của hai bên chưa được đối chiếu với nhau.",
+          "numbers": [
+            {
+              "value": "75",
+              "label": "ngày chiến đấu, từ 7/10 đến 20/12/1947"
+            },
+            {
+              "value": "Hơn 10.000",
+              "label": "quân Pháp tham gia cuộc tiến công"
+            },
+            {
+              "value": "Hơn 7.200",
+              "label": "quân Pháp bị loại khỏi vòng chiến đấu"
+            },
+            {
+              "value": "18",
+              "label": "máy bay bị bắn rơi"
+            },
+            {
+              "value": "54",
+              "label": "tàu, xuồng bị đánh chìm"
+            },
+            {
+              "value": "260",
+              "label": "cán bộ, chiến sĩ ta hy sinh"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+              "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+            },
+            {
+              "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+              "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+            },
+            {
+              "label": "Lời giải hay: Vở bài tập Lịch sử 9, chiến thắng Việt Bắc",
+              "url": "https://loigiaihay.com/giai-bai-tap-6-trang-92-vo-bai-tap-lich-su-9-a66292.html"
+            },
+            {
+              "label": "Thế giới Di sản: Chỉ thị ngày 15/10/1947",
+              "url": "https://thegioidisan.vn/vi/chi-thi-phai-pha-tan-cuoc-tan-cong-mua-dong-cua-giac-phap-va-chien-thang-viet-bac-thu-dong-nam-1947.html"
+            },
+            {
+              "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+              "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+            },
+            {
+              "label": "Wikipedia tiếng Pháp: Opération Léa (đối chiếu)",
+              "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_L%C3%A9a"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "19.12.1946",
+      "text": "Toàn quốc kháng chiến bùng nổ."
+    },
+    {
+      "date": "20.05.1947",
+      "text": "Chủ tịch Hồ Chí Minh đến đồi Khau Tý, ATK Định Hóa."
+    },
+    {
+      "date": "07.10.1947",
+      "text": "Quân Pháp nhảy dù xuống Bắc Kạn, Chợ Mới; cánh quân Lạng Sơn xuất phát."
+    },
+    {
+      "date": "09.10.1947",
+      "text": "Ta bắn rơi máy bay ở Cao Bằng, thu bản kế hoạch hành quân."
+    },
+    {
+      "date": "15.10.1947",
+      "text": "Ban Thường vụ Trung ương ra chỉ thị; bộ đội đánh Chợ Mới."
+    },
+    {
+      "date": "24.10.1947",
+      "text": "Trận Đoan Hùng trên sông Lô, một ngày sau trận Khoan Bộ."
+    },
+    {
+      "date": "30.10.1947",
+      "text": "Tiểu đoàn 374 phục kích đoàn xe Pháp ở đèo Bông Lau."
+    },
+    {
+      "date": "10.11.1947",
+      "text": "Trận Khe Lau, nơi sông Gâm gặp sông Lô."
+    },
+    {
+      "date": "21.11.1947",
+      "text": "Bắt đầu đợt hai; quân Pháp rút dần khỏi nhiều vị trí."
+    },
+    {
+      "date": "30.11.1947",
+      "text": "Bộ đội tập kích đồn Phủ Thông."
+    },
+    {
+      "date": "15.12.1947",
+      "text": "Phục kích ở Đèo Giàng trên đường số 3."
+    },
+    {
+      "date": "20.12.1947",
+      "text": "Chiến dịch kết thúc, theo mốc của Báo Quân đội nhân dân."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bảo tàng Lịch sử Quốc gia: Việt Bắc – Thủ đô gió ngàn",
+      "url": "https://baotanglichsu.vn/vi/Articles/3090/72749/thong-tin-bao-chi-trung-bay-chuyen-dje-viet-bac-thu-djo-gio-ngan.html"
+    },
+    {
+      "label": "Bảo tàng Lịch sử Quốc gia: Chiến thắng Việt Bắc thu – đông 1947",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+    },
+    {
+      "label": "Bảo tàng Lịch sử Quốc gia: Đời sống người lính Việt Minh (tiếng Anh)",
+      "url": "https://baotanglichsu.vn/en/Articles/3181/16207/viet-minh-soldiers-daily-life-in-the-resistant-war-against-french-colonists-in-1945-1954.html"
+    },
+    {
+      "label": "Sự kiện và Nhân chứng: Hồi ký Đại tá Trần Trọng Trung",
+      "url": "https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/nhung-ngay-ban-ron-trong-chien-dich-500743"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Nghệ thuật phản công trong chiến dịch",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nghe-thuat-phan-cong-trong-chien-dich-viet-bac-thu-dong-1947-762107"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Vận dụng cách đánh sáng tạo, linh hoạt",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/chien-dich-phan-cong-viet-bac-thu-dong-1947-van-dung-cach-danh-sang-tao-linh-hoat-440776"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Chiến thắng Việt Bắc thu – đông 1947",
+      "url": "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/chien-thang-viet-bac-thu-dong-1947-buoc-truong-thanh-cua-luc-luong-vu-trang-nhan-dan-viet-nam-797321"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Pháo binh lập công ở đèo Bông Lau",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/phao-binh-lap-cong-o-deo-bong-lau-257795"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Vũ khí trong 60 ngày đêm ở Hà Nội",
+      "url": "https://www.qdnd.vn/ky-niem-75-nam-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-22-12-1944-22-12-2019-va-30-nam-ngay-hoi-quoc-phong-toan-dan-22-12-1989-22-12-2019/tu-lieu-hien-vat/nhung-vu-khi-trong-60-ngay-dem-chien-dau-tai-ha-noi-605687"
+    },
+    {
+      "label": "Báo Nhân Dân: Chiến thắng Việt Bắc thu đông 1947",
+      "url": "https://nhandan.vn/chien-thang-viet-bac-thu-dong-1947-post591881.html"
+    },
+    {
+      "label": "Báo Nhân Dân: Chiến dịch Việt Bắc thu đông năm 1947",
+      "url": "https://special.nhandan.vn/chien-dich-viet-bac-thu-dong/index.html"
+    },
+    {
+      "label": "Trang tin hochiminh.vn: Chủ tịch Hồ Chí Minh với chiến dịch Việt Bắc",
+      "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-voi-chien-dich-viet-bac-thu-dong-nam-1947-573"
+    },
+    {
+      "label": "Lời giải hay: Vở bài tập Lịch sử 9, chiến thắng Việt Bắc",
+      "url": "https://loigiaihay.com/giai-bai-tap-6-trang-92-vo-bai-tap-lich-su-9-a66292.html"
+    },
+    {
+      "label": "VietJack: Trả lời câu hỏi SGK Lịch sử 12, trang 135",
+      "url": "https://vietjack.com/giai-lich-su-lop-12/tra-loi-cau-hoi-lich-su-12-bai-18-trang-135.jsp"
+    },
+    {
+      "label": "VietJack: Tóm tắt bài 18 SGK Lịch sử 12",
+      "url": "https://vietjack.com/giai-bai-tap-lich-su-12/nhung-nam-dau-cua-cuoc-khang-chien-toan-quoc-chong-thuc-dan-phap-1946-1950.jsp"
+    },
+    {
+      "label": "Báo Pháp luật Việt Nam: Chiến dịch Việt Bắc thu – đông 1947",
+      "url": "https://baophapluat.vn/chien-dich-viet-bac-thu-dong-1947-post187295.html"
+    },
+    {
+      "label": "Thế giới Di sản: Chỉ thị ngày 15/10/1947",
+      "url": "https://thegioidisan.vn/vi/chi-thi-phai-pha-tan-cuoc-tan-cong-mua-dong-cua-giac-phap-va-chien-thang-viet-bac-thu-dong-nam-1947.html"
+    },
+    {
+      "label": "TTXVN: Chiến thắng sông Lô",
+      "url": "https://nvsk.vnanet.vn/chien-thang-song-lo-ban-hung-ca-bat-diet-1-39411.vna"
+    },
+    {
+      "label": "Báo Nhân Dân: Kỷ niệm 60 năm chiến thắng sông Lô",
+      "url": "https://nhandan.vn/ocop/ky-niem-60-nam-ngay-chien-thang-song-lo-post445465.html"
+    },
+    {
+      "label": "Báo Tuyên Quang: Trận Khe Lau",
+      "url": "https://baotuyenquang.com.vn/khe-lau-%E2%80%93-chien-thang-gion-gia-tren-mat-tran-song-lo-177319.html"
+    },
+    {
+      "label": "Tiền Phong: Tượng đài Chiến thắng sông Lô",
+      "url": "https://tamviet.tienphong.vn/trang-nghiem-di-tich-tuong-dai-chien-thang-song-lo-post1394531.tpo"
+    },
+    {
+      "label": "Báo Nhân Dân: Hội thảo về di tích chiến thắng sông Lô",
+      "url": "https://nhandan.vn/phat-huy-gia-tri-di-tich-chien-thang-song-lo-post848470.html"
+    },
+    {
+      "label": "Le Souvenir Français: Les opérations Léa et Ceinture (tiếng Pháp)",
+      "url": "https://www.souvenirfrancais-issy.com/2017/11/en-indochine-les-operations-lea-et-ceinture.html"
+    },
+    {
+      "label": "Mémorial national des marins: Chenet, 24/10/1947 (tiếng Pháp)",
+      "url": "https://memorial-national-des-marins.fr/marin/9027-chenet-jean-baptiste-marie.html"
+    },
+    {
+      "label": "Wikipedia tiếng Pháp: Opération Léa (đối chiếu)",
+      "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_L%C3%A9a"
+    },
+    {
+      "label": "Báo Nhân Dân: Trưởng ban Thường trực Quốc hội Nguyễn Văn Tố",
+      "url": "https://nhandan.vn/special/Truong-Ban-ThuongtrucQH-NguyenVanTo/index.html"
+    },
+    {
+      "label": "Báo Nhân Dân: Đại tướng Hoàng Văn Thái",
+      "url": "https://special.nhandan.vn/hoang-van-thai/index.html"
+    },
+    {
+      "label": "Báo Nhân Dân: Bác Hồ với Đại tướng Võ Nguyên Giáp",
+      "url": "https://special.nhandan.vn/Bac-Ho-voi-Dai-tuong-Vo-Nguyen-Giap/index.html"
+    },
+    {
+      "label": "Báo Đại Đoàn Kết: Giáo sư Trần Đại Nghĩa",
+      "url": "https://daidoanket.vn/giao-su-vien-si-tran-dai-nghia-nha-khoa-hoc-kiet-xuat-cua-viet-nam-10022016.html"
+    },
+    {
+      "label": "Báo Lâm Đồng: Từ bazooka Trần Đại Nghĩa đến PNA-2",
+      "url": "https://baolamdong.vn/tu-bazooka-tran-dai-nghia-den-phao-nhiet-ap-pna-2-80-nam-tu-chu-vu-khi-cua-quan-gioi-viet-nam-479412.html"
+    },
+    {
+      "label": "Báo Đại biểu Nhân dân: Trưng bày về đôi dép Bác Hồ",
+      "url": "https://daibieunhandan.vn/huyen-thoai-buoc-chan-ton-vinh-doi-dep-bac-ho-10383479.html"
+    },
+    {
+      "label": "Báo Pháp luật Việt Nam: Đôi dép Bác Hồ",
+      "url": "https://baophapluat.vn/doi-dep-bac-ho-huyen-thoai-buoc-chan-post476694.html"
+    },
+    {
+      "label": "Báo Nhân Dân: Gặp tác giả đôi dép râu",
+      "url": "https://nhandan.vn/chinhtri/item/8475602-.html"
+    },
+    {
+      "label": "Văn hóa và Phát triển: Mũ nan tre bọc vải",
+      "url": "https://vanhoavaphattrien.vn/mu-nam-tre-boc-vai-nguy-trang-bieu-tuong-cua-bo-doi-cu-ho-trong-khang-chien-chong-phap-co-tu-khi-nao-a24293.html"
+    },
+    {
+      "label": "Nông nghiệp và Môi trường: Nhà sàn người Tày ở Cường Lợi",
+      "url": "https://nongnghiepmoitruong.vn/giu-ban-sac-nguoi-tay-qua-nhung-nep-nha-san-i840353.html"
+    },
+    {
+      "label": "Báo Văn Hóa: Những nếp nhà sàn người Tày",
+      "url": "https://baovanhoa.vn/dan-toc-ton-giao/nhung-nep-nha-san-nguoi-tay-niu-giu-hon-cot-ban-lang-279102.html"
+    },
+    {
+      "label": "Báo Quân đội nhân dân: Hoàng Đạo Thúy và ngành thông tin",
+      "url": "https://qdnd.vn/phong-su-dieu-tra/ky-su-nhan-vat/hoang-dao-thuy-nguoi-anh-ca-cua-bo-doi-thong-tin-lien-lac-477936"
+    }
+  ]
+}

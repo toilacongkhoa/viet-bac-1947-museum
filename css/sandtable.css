@@ -1,0 +1,101 @@
+/* Bảng điều khiển sa bàn. Màu, chữ, khoảng cách lấy từ theme.css. */
+.st-panel, .st-panel * { box-sizing: border-box; }
+.st-panel {
+  position: absolute; z-index: 20; bottom: max(var(--sp-4), env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+  width: min(960px, calc(100% - var(--sp-8))); padding: var(--sp-4);
+  display: grid; gap: var(--sp-2) var(--sp-4); grid-template-columns: minmax(0, 1fr);
+  color: var(--cream); background: var(--night-panel); border: 1px solid var(--line); border-radius: var(--radius-l);
+  font-family: var(--font-ui); font-size: var(--fs-s); line-height: 1.5;
+}
+.st-panel[hidden] { display: none; }
+.st-story { padding-right: calc(var(--tap) + var(--sp-2)); min-height: 112px; }
+.st-meta { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-s); }
+.st-phase { padding: 1px var(--sp-2); border-radius: var(--radius); background: var(--red); color: var(--cream); font-weight: 600; white-space: nowrap; }
+.st-date { color: var(--gold); font-weight: 600; font-variant-numeric: tabular-nums; }
+.st-title { margin: var(--sp-1) 0 0; font-family: var(--font-title); font-size: var(--fs-l); line-height: 1.3; font-weight: 600; }
+.st-text { margin: var(--sp-1) 0 0; max-width: 88ch; font-size: var(--fs-m); line-height: 1.5; color: var(--cream); }
+
+.st-btn, .st-step { min-width: var(--tap); height: var(--tap); padding: 0 var(--sp-2); border: 0; border-radius: var(--radius); background: none; color: var(--cream); font: 600 var(--fs-s)/1 var(--font-ui); cursor: pointer; flex: none; touch-action: manipulation; }
+.st-btn svg { width: 24px; height: 24px; fill: currentColor; display: block; margin: auto; }
+.st-btn:disabled { opacity: .35; cursor: default; }
+.st-play { background: var(--gold); color: var(--ink); border-radius: 50%; padding: 0; }
+.st-panel :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.st-play:focus-visible { outline-color: var(--cream); }
+.st-close { position: absolute; top: var(--sp-2); right: var(--sp-2); }
+
+.st-controls { display: flex; align-items: center; gap: var(--sp-1); min-width: 0; }
+.st-track { position: relative; flex: 1; min-width: 0; margin: 0 var(--sp-2); height: var(--tap); }
+.st-range { -webkit-appearance: none; appearance: none; width: 100%; height: 100%; margin: 0; background: none; cursor: pointer; display: block; }
+.st-range::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--gold) var(--st-at, 0%), var(--line) var(--st-at, 0%)); }
+.st-range::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--gold) var(--st-at, 0%), var(--line) var(--st-at, 0%)); }
+.st-range::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -7px; border-radius: 50%; background: var(--cream); border: 3px solid var(--red); }
+.st-range::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--cream); border: 3px solid var(--red); }
+.st-ticks { position: absolute; left: 10px; right: 10px; bottom: 6px; height: 6px; pointer-events: none; }
+.st-ticks i { position: absolute; width: 2px; height: 6px; margin-left: -1px; background: var(--cream-dim); }
+.st-time { color: var(--cream-dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.st-extra { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); min-width: 0; }
+.st-steps, .st-tools, .st-speeds { display: flex; align-items: center; }
+.st-step { padding: 0; }
+.st-step span { display: grid; place-items: center; width: 30px; height: 30px; margin: auto; border-radius: 50%; border: 1px solid var(--line); }
+.st-step.st-done span { border-color: var(--gold); }
+.st-step[aria-current] span { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.st-tools .st-btn { color: var(--cream-dim); }
+.st-tools .st-btn[aria-pressed="true"], .st-tools .st-btn[aria-expanded="true"] { color: var(--gold); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.st-cycle { display: none; }
+.st-tools .st-cycle { color: var(--gold); }
+
+.st-legend { display: none; position: absolute; right: 0; bottom: calc(100% + var(--sp-2)); margin: 0; padding: var(--sp-3) var(--sp-4); list-style: none; background: var(--night-panel); border: 1px solid var(--line); border-radius: var(--radius); grid-template-columns: auto auto; gap: var(--sp-2) var(--sp-6); }
+.st-legend-open .st-legend { display: grid; }
+.st-legend li { display: flex; align-items: center; gap: var(--sp-2); white-space: nowrap; }
+.st-legend .st-credit { grid-column: 1 / -1; white-space: normal; font-size: var(--fs-xs); color: var(--cream-dim); }
+.st-key { width: 30px; height: 14px; flex: none; }
+.st-key-french, .st-key-viet, .st-key-retreat { clip-path: polygon(0 32%, 60% 32%, 60% 0, 100% 50%, 60% 100%, 60% 68%, 0 68%); background: #3f7fd6; }
+.st-key-viet { background: #e0392d; }
+.st-key-retreat { background: linear-gradient(90deg, #9fd4f5 0 22%, transparent 22% 34%, #9fd4f5 34% 54%, transparent 54% 62%, #9fd4f5 62%); }
+.st-key-battle { height: 20px; background: #ffd84a; clip-path: polygon(50% 0, 56% 34%, 82% 36%, 61% 56%, 69% 92%, 50% 70%, 31% 92%, 39% 56%, 18% 36%, 44% 34%); }
+.st-key-chute { height: 16px; background: #fff6e2; clip-path: polygon(17% 45%, 24% 14%, 50% 0, 76% 14%, 83% 45%, 53% 100%, 47% 100%); }
+.st-key-atk { width: 20px; height: 20px; margin: 0 5px; border-radius: 50%; border: 3px solid #e0392d; }
+
+@media (hover: hover) { .st-btn:not(:disabled):not(.st-play):hover, .st-step:hover { background: var(--line); } }
+
+/* Màn rộng: lời bên trái, nút bên phải, để bảng thấp nhất có thể */
+@media (min-width: 1000px) and (min-height: 481px) {
+  .st-panel { width: min(1180px, calc(100% - var(--sp-8))); padding: var(--sp-3) var(--sp-4); grid-template-columns: minmax(0, 1fr) 440px; gap: 0 var(--sp-6); }
+  .st-story { grid-row: 1 / 3; padding-right: 0; min-height: 0; height: 132px; overflow-y: auto; }
+  .st-text { font-size: 15px; line-height: 1.45; }
+  .st-controls, .st-extra { grid-column: 2; }
+  .st-extra { flex-direction: column; align-items: stretch; gap: 0; }
+  .st-steps, .st-tools { justify-content: space-between; }
+  .st-close { top: calc(-1 * (var(--tap) + var(--sp-2))); right: 0; background: var(--night-panel); }
+  .st-legend { right: calc(var(--tap) + var(--sp-2)); grid-template-columns: repeat(3, auto); }
+}
+
+/* Điện thoại dọc */
+@media (max-width: 699px) {
+  .st-panel { width: calc(100% - var(--sp-4)); bottom: max(var(--sp-2), env(safe-area-inset-bottom)); padding: var(--sp-3) var(--sp-2) var(--sp-1); gap: var(--sp-1); }
+  .st-story { padding: 0 0 0 var(--sp-1); height: 156px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .st-meta, .st-title { padding-right: var(--tap); }
+  .st-meta { font-size: var(--fs-xs); }
+  .st-title { font-size: var(--fs-m); }
+  .st-text { font-size: var(--fs-s); line-height: 1.45; }
+  .st-close { top: var(--sp-1); right: var(--sp-1); }
+  .st-steps, .st-speeds, .st-time { display: none; }
+  .st-cycle { display: inline-block; }
+  .st-extra { justify-content: flex-end; }
+  .st-legend { left: 0; right: 0; justify-content: space-between; gap: var(--sp-2); }
+}
+/* Điện thoại ngang: lời bên trái, nút bên phải */
+@media (max-height: 480px) and (min-width: 560px) {
+  .st-panel { width: calc(100% - var(--sp-4)); bottom: max(var(--sp-2), env(safe-area-inset-bottom)); padding: var(--sp-2) var(--sp-3); grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: 0 var(--sp-3); }
+  .st-story { grid-row: 1 / 3; height: 96px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-right: var(--sp-2); }
+  .st-title { font-size: var(--fs-s); margin-top: 0; }
+  .st-meta { font-size: var(--fs-xs); }
+  .st-text { font-size: var(--fs-s); line-height: 1.4; margin: 0; }
+  .st-controls { grid-column: 2; }
+  .st-extra { grid-column: 2; padding-right: 0; justify-content: flex-end; }
+  .st-steps, .st-speeds, .st-time { display: none; }
+  .st-cycle { display: inline-block; }
+  .st-close { top: auto; bottom: calc(100% + var(--sp-1)); right: 0; background: var(--night-panel); }
+  .st-legend { right: calc(var(--tap) + var(--sp-1)); grid-template-columns: repeat(3, auto); gap: var(--sp-1) var(--sp-3); }
+}
