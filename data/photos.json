@@ -1,0 +1,509 @@
+[
+  {
+    "id": "ho-chi-minh-chan-dung",
+    "file": "assets/photos/ho-chi-minh-chan-dung.webp",
+    "w": 1049,
+    "h": 1400,
+    "exhibits": [
+      "r5-ho-chi-minh"
+    ],
+    "caption": "Chân dung Chủ tịch Hồ Chí Minh, chụp khoảng năm 1946 – 1947.",
+    "author": "Không rõ tác giả",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Vietnam",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_-_1946_Portrait.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "vo-nguyen-giap-ho-chi-minh-1945",
+    "file": "assets/photos/vo-nguyen-giap-ho-chi-minh-1945.webp",
+    "w": 960,
+    "h": 1183,
+    "exhibits": [
+      "r5-vo-nguyen-giap",
+      "r5-ho-chi-minh",
+      "r3-bo-tong"
+    ],
+    "caption": "Võ Nguyên Giáp (trái) và Hồ Chí Minh năm 1945, hai năm trước chiến dịch; ảnh do một sĩ quan Mỹ thuộc nhóm “Con Nai” (OSS) chụp.",
+    "author": "Sĩ quan nhóm “Con Nai” (OSS), không rõ tên",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-because",
+    "source": "https://commons.wikimedia.org/wiki/File:Giap-Ho.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "nha-hat-lon-xe-phap",
+    "file": "assets/photos/nha-hat-lon-xe-phap.webp",
+    "w": 1400,
+    "h": 980,
+    "exhibits": [
+      "r1-toan-quoc"
+    ],
+    "caption": "Xe quân sự Pháp trước Nhà hát Lớn Hà Nội bị hư hại sau giao tranh; ảnh lưu trữ ghi ngày 2/1/1947.",
+    "author": "Agence France-Presse (AFP) / Anefo, Nationaal Archief",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ongeregeldheden_in_Indo-China,_Bestanddeelnr_901-9815.jpg",
+    "modified": "đã cắt viền, đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "atk-dinh-hoa",
+    "file": "assets/photos/atk-dinh-hoa.webp",
+    "w": 1200,
+    "h": 900,
+    "exhibits": [
+      "r1-atk",
+      "r6-can-cu"
+    ],
+    "caption": "Lán lợp lá và đường hào tại khu di tích An toàn khu Định Hóa, Thái Nguyên; ảnh hiện đại, đăng năm 2007.",
+    "author": "Viethavvh",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+    "source": "https://commons.wikimedia.org/wiki/File:ATK_Dinh_Hoa.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "linh-du-phap",
+    "file": "assets/photos/linh-du-phap.webp",
+    "w": 1400,
+    "h": 895,
+    "exhibits": [
+      "r2-quan-du",
+      "r2-du"
+    ],
+    "caption": "Dù thả xuống gần một con sông trong Chiến tranh Đông Dương; ảnh chụp trong khoảng 1946 – 1954, không rõ địa điểm và ngày.",
+    "author": "Không rõ người chụp; Gautier Sauteret / Cassowary’s Archive số hóa",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-anon-70-EU",
+    "source": "https://commons.wikimedia.org/wiki/File:French_paratroopers_First_Indochina_War.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "xuong-lcvp",
+    "file": "assets/photos/xuong-lcvp.webp",
+    "w": 1205,
+    "h": 830,
+    "exhibits": [
+      "r2-phia-tay",
+      "r2-tau-do-bo",
+      "r4-song-lo"
+    ],
+    "caption": "Hai xuồng đổ bộ LCVP bọc thép của Pháp trên một tuyến sông ở Việt Nam, năm 1954; không phải ảnh trận sông Lô 1947.",
+    "author": "Naval History and Heritage Command, NH 79373",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+    "source": "https://commons.wikimedia.org/wiki/File:NH_79373.jpg",
+    "modified": "đã cắt viền, đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "tuong-dai-song-lo",
+    "file": "assets/photos/tuong-dai-song-lo.webp",
+    "w": 1024,
+    "h": 768,
+    "exhibits": [
+      "r6-ky-uc",
+      "r4-song-lo"
+    ],
+    "caption": "Tượng đài Chiến thắng Sông Lô ở Đoan Hùng, Phú Thọ, ảnh chụp năm 2015.",
+    "author": "Vhung1214",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_chi%E1%BA%BFn_th%E1%BA%AFng_S%C3%B4ng_L%C3%B4.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "trung-doan-thang-long",
+    "file": "assets/photos/trung-doan-thang-long.webp",
+    "w": 1400,
+    "h": 901,
+    "exhibits": [
+      "r1-truoc-gio",
+      "r1-toan-quoc",
+      "r3-phoi-hop"
+    ],
+    "caption": "Toán vệ quốc quân Trung đoàn Thăng Long trước giờ xuất kích, tháng 12/1946, gần một năm trước chiến dịch.",
+    "author": "Nguyễn Bá Khoản (Trung tâm Lưu trữ Quốc gia III)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Vietnam",
+    "source": "https://commons.wikimedia.org/wiki/File:Les_tireurs_du_r%C3%A9giment_Th%C4%83ng-long_pr%C3%A9parent_%C3%A0_se_battre,_dec._1946.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "nui-phia-den",
+    "file": "assets/photos/nui-phia-den.webp",
+    "w": 1280,
+    "h": 591,
+    "exhibits": [
+      "r1-viet-bac",
+      "r1-dia-hinh"
+    ],
+    "caption": "Núi rừng Phia Đén, Cao Bằng, thuộc vùng Việt Bắc; ảnh hiện đại, năm 2026.",
+    "author": "HTDraw",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain-landscape-of-Phia-Den-Phia-Oac-Phia-Den-Nature-Reserve.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "deo-khau-coc-cha",
+    "file": "assets/photos/deo-khau-coc-cha.webp",
+    "w": 1050,
+    "h": 1400,
+    "exhibits": [
+      "r1-dia-hinh",
+      "r6-bai-hoc"
+    ],
+    "caption": "Đèo Khau Cốc Chà ở Bảo Lạc, Cao Bằng, ảnh năm 2023; con đường trong ảnh là đường hiện đại.",
+    "author": "NKSTTSSHNVN",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Khau_C%E1%BB%91c_Ch%C3%A0_pass_by_phone.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "luoc-do-lea",
+    "file": "assets/photos/luoc-do-lea.webp",
+    "w": 718,
+    "h": 486,
+    "exhibits": [
+      "r2-ke-hoach",
+      "r3-ba-mat-tran"
+    ],
+    "caption": "Lược đồ các hướng tiến quân của Pháp ở Bắc Bộ, thu – đông 1947; bản vẽ năm 2005 dựa theo sách của Bernhard Heimann.",
+    "author": "Kl833x9 (Wikimedia Commons)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Map_tonkin_autumn_1947.jpg",
+    "modified": "đã cắt viền, chuyển sang WebP"
+  },
+  {
+    "id": "lang-son-khoang-1910",
+    "file": "assets/photos/lang-son-khoang-1910.webp",
+    "w": 1355,
+    "h": 900,
+    "exhibits": [
+      "r2-phia-dong"
+    ],
+    "caption": "Lạng Sơn với đường sắt và sông Kỳ Cùng trên một bưu ảnh khoảng năm 1910; năm 1947, cánh quân đường số 4 xuất phát từ Lạng Sơn.",
+    "author": "Nhà xuất bản Indochine Films et Cinémas, Hà Nội",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+    "source": "https://commons.wikimedia.org/wiki/File:Langson_(Tonkin)_-_La_voie_ferree_et_le_Son_Ki-Cung_(Edit._Indochine_Films_et_Cinemas,_Hanoi).jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "doan-xe-phu-doan",
+    "file": "assets/photos/doan-xe-phu-doan.webp",
+    "w": 1242,
+    "h": 936,
+    "exhibits": [
+      "r2-tiep-te",
+      "r4-dot-hai"
+    ],
+    "caption": "Lính và xe tải của phía Pháp gần Phủ Đoan, nơi sông Chảy gặp sông Lô, trong cuộc hành quân Lorraine; ảnh lưu trữ đề tháng 1/1953, không phải năm 1947.",
+    "author": "Naval History and Heritage Command, NH 74169",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+    "source": "https://commons.wikimedia.org/wiki/File:NH_74169.jpg",
+    "modified": "đã cắt viền, đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "tu-trung-bay-viet-bac",
+    "file": "assets/photos/tu-trung-bay-viet-bac.webp",
+    "w": 1400,
+    "h": 933,
+    "exhibits": [
+      "r3-bo-tong",
+      "r3-ba-mat-tran",
+      "r5-bazooka",
+      "r5-sung-truong"
+    ],
+    "caption": "Tủ trưng bày về chiến dịch Việt Bắc 1947 tại Bảo tàng Lịch sử Quân sự Việt Nam, Hà Nội, có lược đồ chiến dịch, súng và tài liệu; ảnh năm 2012.",
+    "author": "Gary Todd",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:20th_Century_Wars_for_Vietnamese_Independence_(9735481756).jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "may-bay-toucan-1948",
+    "file": "assets/photos/may-bay-toucan-1948.webp",
+    "w": 1024,
+    "h": 700,
+    "exhibits": [
+      "r3-tai-lieu",
+      "r2-quan-du"
+    ],
+    "caption": "Máy bay AAC.1 Toucan, bản Junkers Ju 52 do Pháp sản xuất, chụp tại Manchester (Anh) năm 1948; đây là máy bay dân sự, không phải chiếc bị bắn rơi ở Cao Bằng.",
+    "author": "RuthAS",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AAC.1_F-BBYB_STA_Ringway_1948_edited-2.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "truong-chinh-1951",
+    "file": "assets/photos/truong-chinh-1951.webp",
+    "w": 673,
+    "h": 1000,
+    "exhibits": [
+      "r3-chi-thi"
+    ],
+    "caption": "Chân dung Tổng Bí thư Trường Chinh, khoảng năm 1951.",
+    "author": "Không rõ tác giả",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-China",
+    "source": "https://commons.wikimedia.org/wiki/File:Truong_Chinh_circa_1951.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "ban-do-bac-kan-1909",
+    "file": "assets/photos/ban-do-bac-kan-1909.webp",
+    "w": 1400,
+    "h": 977,
+    "exhibits": [
+      "r3-ba-mat-tran",
+      "r4-bac-kan"
+    ],
+    "caption": "Bản đồ tỉnh Bắc Kạn trong tập Atlas général de l’Indo-Chine française, năm 1909.",
+    "author": "Clément-Casimir de Chabert-Ostland, Lucien Gallois",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+    "source": "https://commons.wikimedia.org/wiki/File:Province_de_Bac-Kan_(1909).jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "co-dan-quan-thai-nguyen",
+    "file": "assets/photos/co-dan-quan-thai-nguyen.webp",
+    "w": 1400,
+    "h": 828,
+    "exhibits": [
+      "r3-phoi-hop"
+    ],
+    "caption": "Cờ đuôi nheo thêu chữ “Dân quân Việt Nam – tỉnh Thái Nguyên”, khoảng năm 1950, trưng bày tại Bảo tàng Quân đội Pháp ở Paris.",
+    "author": "G.Garitan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fanion_vietminh_vers_1950_05738.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "bia-phu-thong",
+    "file": "assets/photos/bia-phu-thong.webp",
+    "w": 1400,
+    "h": 934,
+    "exhibits": [
+      "r4-bac-kan",
+      "r6-ky-uc"
+    ],
+    "caption": "Bia tại di tích Phủ Thông, Bắc Kạn, ghi tên bộ đội hy sinh trong trận đánh đồn năm 1948, sau chiến dịch Việt Bắc; ảnh năm 2026.",
+    "author": "Mprictor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Viet_Minh_Memorial_plinths_at_Phu_Tong_Hoa.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "song-lo-phu-tho",
+    "file": "assets/photos/song-lo-phu-tho.webp",
+    "w": 1400,
+    "h": 1050,
+    "exhibits": [
+      "r4-song-lo",
+      "r1-dia-hinh"
+    ],
+    "caption": "Sông Lô, đoạn qua tỉnh Phú Thọ, ảnh năm 2005.",
+    "author": "Viethavvh",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+    "source": "https://commons.wikimedia.org/wiki/File:Song_Lo.JPG",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "nui-cao-bang",
+    "file": "assets/photos/nui-cao-bang.webp",
+    "w": 1400,
+    "h": 928,
+    "exhibits": [
+      "r4-bong-lau",
+      "r1-viet-bac"
+    ],
+    "caption": "Núi đá vôi và cánh đồng ở Cao Bằng, ảnh hiện đại (đăng năm 2007), minh họa địa hình vùng này; không phải đèo Bông Lau.",
+    "author": "Mike Williams (Ajarnmike)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:CaoBang.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "song-lo-tuyen-quang",
+    "file": "assets/photos/song-lo-tuyen-quang.webp",
+    "w": 1400,
+    "h": 1050,
+    "exhibits": [
+      "r4-dot-hai",
+      "r4-song-lo",
+      "r2-phia-tay"
+    ],
+    "caption": "Sông Lô, đoạn qua Tuyên Quang, ảnh năm 2009.",
+    "author": "Saigon_punkid",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:LoTuyenQuang.JPG",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "hoang-van-thai-1986",
+    "file": "assets/photos/hoang-van-thai-1986.webp",
+    "w": 983,
+    "h": 1400,
+    "exhibits": [
+      "r5-hoang-van-thai"
+    ],
+    "caption": "Đại tướng Hoàng Văn Thái năm 1986; trong chiến dịch 1947, ông là Tổng Tham mưu trưởng.",
+    "author": "Hoang Van Thai (tên ghi trên Wikimedia Commons)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A1i_t%C6%B0%E1%BB%9Bng_Ho%C3%A0ng_V%C4%83n_Th%C3%A1i.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "son-phao-75mm",
+    "file": "assets/photos/son-phao-75mm.webp",
+    "w": 1400,
+    "h": 933,
+    "exhibits": [
+      "r5-phao-binh"
+    ],
+    "caption": "Sơn pháo 75 mm tại Bảo tàng Lịch sử Quân sự Việt Nam, Hà Nội, ảnh năm 2012; hiện vật này gắn với chiến dịch Điện Biên Phủ 1954.",
+    "author": "Gary Todd",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:75mm_Mountain_Artillery_Piece_(9732072597).jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "phu-hieu-thu-giu-lea",
+    "file": "assets/photos/phu-hieu-thu-giu-lea.webp",
+    "w": 1400,
+    "h": 543,
+    "exhibits": [
+      "r6-ket-thuc",
+      "r3-tai-lieu"
+    ],
+    "caption": "Hai phù hiệu sao vàng bị quân Pháp thu trong cuộc hành quân Léa năm 1947, trưng bày tại Bảo tàng Quân đội Pháp ở Paris.",
+    "author": "G.Garitan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:InSignes_pris_lors_de_l%27op%C3%A9ration_L%C3%A9a_1947_05732.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "ban-do-dong-duong-1947",
+    "file": "assets/photos/ban-do-dong-duong-1947.webp",
+    "w": 960,
+    "h": 1363,
+    "exhibits": [
+      "r6-can-cu",
+      "r6-ke-hoach-that-bai"
+    ],
+    "caption": "Bản đồ Đông Dương cuối năm 1947: màu cam là vùng Việt Minh kiểm soát, màu tím là vùng Pháp kiểm soát; bản vẽ hiện đại, chú giải tiếng Đức.",
+    "author": "Don-kun, NordNordWest",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:First_Indochina_War_map_1947_de.png",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "salan-1953",
+    "file": "assets/photos/salan-1953.webp",
+    "w": 1400,
+    "h": 1291,
+    "exhibits": [
+      "r6-ke-hoach-that-bai",
+      "r2-ke-hoach"
+    ],
+    "caption": "Tướng Raoul Salan (trái), người soạn kế hoạch Léa, cùng Hoàng thân Savang tại Luông Pha Băng, Lào, tháng 5/1953.",
+    "author": "Daan Noske / Anefo, Nationaal Archief",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Strijd_in_Laos._Franse_Generaal_Salan_en_Prins_Savang_Loeang_Prabang_,_hoofdstad,_Bestanddeelnr_905-7049.jpg",
+    "modified": "đã cắt viền, đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "song-gam",
+    "file": "assets/photos/song-gam.webp",
+    "w": 1280,
+    "h": 791,
+    "exhibits": [
+      "r6-bai-hoc",
+      "r1-dia-hinh"
+    ],
+    "caption": "Sông Gâm ở Yên Phú, Bắc Mê (Hà Giang), ảnh năm 2007, khi hồ thủy điện Tuyên Quang đang tích nước.",
+    "author": "BacLuong",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Song_Gam_@YenPhu-BacMe%272007.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "bazooka-m9a1",
+    "file": "assets/photos/bazooka-m9a1.webp",
+    "w": 960,
+    "h": 222,
+    "exhibits": [
+      "r5-bazooka"
+    ],
+    "caption": "Súng bazooka M9A1 của Mỹ, hiện vật Bảo tàng Quân đội Thụy Điển; không phải khẩu do quân giới Việt Nam chế tạo.",
+    "author": "Armémuseum (Bảo tàng Quân đội Thụy Điển)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocket_Launcher,_M9A1_%22Bazooka%22_AM.003558_(1).jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "sung-mas-36",
+    "file": "assets/photos/sung-mas-36.webp",
+    "w": 1128,
+    "h": 511,
+    "exhibits": [
+      "r5-sung-truong"
+    ],
+    "caption": "Súng trường MAS-36 của Pháp, khẩu sản xuất sau Thế chiến II, hiện vật Bảo tàng Quân đội Thụy Điển.",
+    "author": "Armémuseum (Bảo tàng Quân đội Thụy Điển)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MAS_Mod%C3%A8le_36.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "may-vo-tuyen-scr-300",
+    "file": "assets/photos/may-vo-tuyen-scr-300.webp",
+    "w": 1157,
+    "h": 1400,
+    "exhibits": [
+      "r5-dien-dai"
+    ],
+    "caption": "Máy vô tuyến SCR-300 của Mỹ, thập niên 1940, tại National Electronics Museum, Maryland, ảnh năm 2014.",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:SCR-300_battery-powered_FM_voice_receiver_transmitter,_Motorola,_1940_-_National_Electronics_Museum_-_DSC00176.JPG",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  },
+  {
+    "id": "dep-lop",
+    "file": "assets/photos/dep-lop.webp",
+    "w": 1170,
+    "h": 1400,
+    "exhibits": [
+      "r5-dep-lop"
+    ],
+    "caption": "Dép cắt từ lốp xe, hiện vật thời chiến tranh chống Mỹ, muộn hơn chiến dịch 1947; ảnh năm 2017.",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_Sandals.jpg",
+    "modified": "đã thu nhỏ, chuyển sang WebP"
+  }
+]
