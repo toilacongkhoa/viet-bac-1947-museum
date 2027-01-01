@@ -152,8 +152,8 @@ function stepWalk(dt) {
   const w = walk; w.t = Math.min(1, w.t + dt / w.dur); const k = w.t < .5 ? 2 * w.t * w.t : 1 - 2 * (1 - w.t) ** 2, s = k * w.len
   ;[me.x, me.z] = pointAt(w, s)
   const ahead = pointAt(w, Math.min(w.len, s + 1.1)), left = w.len - s, dx = ahead[0] - me.x, dz = ahead[1] - me.z
-  let want = me.yaw; if (left > 1.6 && Math.hypot(dx, dz) > .2) want = Math.atan2(-dx, -dz); else if (w.yaw != null) want = w.yaw
-  const rate = 1 - Math.exp(-dt * (left < 1.6 ? 5.5 : 3.4)); me.yaw += wrapA(want - me.yaw) * rate; me.pitch += ((left < 1.6 ? w.pitch : 0) - me.pitch) * rate
+  let want = me.yaw; if (w.free); else if (left > 1.6 && Math.hypot(dx, dz) > .2) want = Math.atan2(-dx, -dz); else if (w.yaw != null) want = w.yaw
+  const rate = 1 - Math.exp(-dt * (left < 1.6 ? 5.5 : 3.4)); me.yaw += wrapA(want - me.yaw) * rate; if (!w.free) me.pitch += ((left < 1.6 ? w.pitch : 0) - me.pitch) * rate
   if (w.t >= 1 && (w.yaw == null || Math.abs(wrapA(w.yaw - me.yaw)) < .004 || calm)) { if (w.yaw != null) { me.yaw = w.yaw; me.pitch = w.pitch } walk = null; w.done?.() }
 }
 function visitRoom(id) { closePanel(); const [x, z, yaw] = roomById[id].start; goTo(x, z, yaw) }
@@ -197,7 +197,7 @@ function tick(dt) {
     const on = (...k) => k.some(c => keys.has(c)) ? 1 : 0, f = on('KeyW', 'ArrowUp') - on('KeyS', 'ArrowDown'), s = on('KeyD') - on('KeyA'), turn = on('ArrowLeft') - on('ArrowRight')
     const sp = 3 / Math.max(1, Math.hypot(f, s)), k = 1 - Math.exp(-dt * 9), sn = Math.sin(me.yaw), cs = Math.cos(me.yaw)
     vel[0] += ((-sn * f + cs * s) * sp - vel[0]) * k; vel[1] += ((-cs * f - sn * s) * sp - vel[1]) * k
-    if (Math.hypot(...vel) > .03) { const nx = me.x + vel[0] * dt, nz = me.z + vel[1] * dt; if (walkable(grid, nx, me.z)) me.x = nx; if (walkable(grid, me.x, nz)) me.z = nz; if (f || s) { if (active) closePanel(); me.pitch *= 1 - k * .15 } dirty = true }
+    if (Math.hypot(...vel) > .03) { const nx = me.x + vel[0] * dt, nz = me.z + vel[1] * dt; if (walkable(grid, nx, me.z)) me.x = nx; if (walkable(grid, me.x, nz)) me.z = nz; if ((f || s) && active) closePanel(); dirty = true }
     if (turn) { me.yaw += turn * dt * 1.7; dirty = true }
   } else if (document.body.classList.contains('intro') && !calm) { me.yaw = .16 * Math.sin(performance.now() / 5200); dirty = true }
   if (orbit.goal && mode !== 'walk') { const k = calm ? 1 : 1 - Math.exp(-dt * 2.6); orbit.el += (orbit.goal.el - orbit.el) * k; orbit.r += (orbit.goal.r - orbit.r) * k; if (Math.abs(orbit.goal.r - orbit.r) < .01) orbit.goal = null; dirty = true }
@@ -234,7 +234,7 @@ cv.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button) return; 
 cv.addEventListener('pointermove', e => {
   if (drag) {
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.moved && Math.hypot(dx, dy) < 5) return
-    drag.moved = true; drag.x = e.clientX; drag.y = e.clientY; cv.classList.add('drag'); heat(null); light1(null); $('tip').hidden = true; if (touring) stopTour(); if (walk) { walk.yaw = null }
+    drag.moved = true; drag.x = e.clientX; drag.y = e.clientY; cv.classList.add('drag'); heat(null); light1(null); $('tip').hidden = true; if (touring) stopTour(); if (walk) { walk.yaw = null; walk.free = true } // người xem đã tự xoay thì không tự xoay nữa
     if (mode === 'walk') { const k = camera.fov / 62 * LOOK * 900 / innerHeight; me.yaw += dx * k; me.pitch = clamp(me.pitch + dy * k, -1.2, 1.2) } else { orbit.goal = null; orbit.az -= dx * LOOK * 1.5; orbit.el = clamp(orbit.el + dy * LOOK * 1.2, mode === 'above' ? .35 : .15, 1.5) }
     dirty = true; return
   }
